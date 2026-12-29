@@ -1,0 +1,57 @@
+<!DOCTYPE html><!-- © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md -->
+<html lang="id"><head><meta charset="utf-8"><title>Kenapa habis makan siang ngantuk</title>
+<meta name="claude:search" content="Video informatif kocak 3D berdurasi 60 detik dalam bahasa Indonesia tentang kenapa kita ngantuk habis makan siang. Dimas tumbang di meja kantor, Dokter Sinta menjelaskan jam tubuh, lalu Codet, Bayu, Ujang, dan Arga ikut nimbrung. Penonton memutar video vertikal 9:16, mencoba suara karakter, membaca naskah, dan membuka sumber faktanya. Tampilannya kuning cerah dan ungu seperti kartun.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#ffbe3d;--ink:#2a1246;--deep:#4b1fa0;--pop:#ffe93b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.45 "Baloo 2","Trebuchet MS",sans-serif;overflow-x:clip}
+main{max-width:1160px;margin:auto;padding:clamp(20px,4vw,48px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(24px,5vw,72px);align-items:center;min-height:100vh}
+h1{font-size:clamp(42px,6vw,70px);line-height:.92;font-weight:800;margin:0 0 16px}
+h2{font-size:27px;line-height:1.1;font-weight:800;margin:26px 0 8px}p{margin:0 0 12px;max-width:46ch}a{color:var(--deep);font-weight:700}
+#film{position:relative;aspect-ratio:9/16;background:#3b1391;border-radius:26px;overflow:hidden;box-shadow:0 0 0 8px var(--deep)}
+canvas{width:100%;height:100%;display:block}button{font:inherit;color:inherit;cursor:pointer;border:0;min-height:44px}
+:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+#big{position:absolute;inset:0;width:100%;background:none;display:grid;place-items:end center;padding-bottom:6%;font-size:32px;font-weight:800}#big span{background:var(--pop);padding:10px 30px;border-radius:99px}#big[hidden]{display:none}
+#bar{display:flex;gap:10px;align-items:center;margin-top:20px}#bar button{background:var(--deep);color:#fff;border-radius:14px;padding:0 18px;font-weight:700}#seek{flex:1;height:44px;accent-color:var(--deep)}#time{font-variant-numeric:tabular-nums;font-weight:700}
+#cast{list-style:none;margin:0;padding:0;display:grid;gap:10px}#cast button{display:flex;width:100%;gap:14px;align-items:center;justify-content:space-between;text-align:left;padding:10px 18px;border-radius:18px;background:var(--deep);color:#fff}#cast li:nth-child(2) button{background:#a3263f}#cast li:nth-child(3) button{background:#1d6b4a}
+#cast li:nth-child(4) button{background:#8a3d00}#cast b{display:block;font-size:22px;line-height:1.2}#cast i{font-style:normal;font-weight:800;color:var(--pop);flex:none}
+details{margin-top:14px;border-top:3px solid var(--deep)}summary{cursor:pointer;padding:10px 0;font-weight:800;min-height:44px}ul.src{margin:0;padding-left:20px}ul.src li{margin-bottom:8px}
+#script button{display:grid;grid-template-columns:44px 78px minmax(0,1fr);gap:8px;width:100%;text-align:left;background:none;padding:6px 0}#script button:hover{background:#ffffff55}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr);align-items:start}#stage{order:-1;max-width:400px;width:100%;margin:auto}}
+</style></head><body>
+<main><section><h1>Kenapa habis makan siang ngantuk?</h1>
+<p>Dimas tumbang di meja rapat, perutnya dituduh nyolong darah, dan Codet nyari pelakunya.</p>
+<h2>Dengar karakternya</h2><ul id="cast"></ul>
+<details><summary>Sumber faktanya</summary><ul class="src">
+<li>Turunnya kewaspadaan di awal siang tetap bisa muncul walau kita belum makan. Makan siang tinggi karbohidrat bisa memperparah: <a href="https://pubmed.ncbi.nlm.nih.gov/15892914/">ulasan tahun 2005</a></li>
+<li>Di simulator menyetir, makan siang besar bikin peserta lebih ngantuk daripada makan siang ringan. Kurang tidur ikut memperburuk: <a href="https://pubmed.ncbi.nlm.nih.gov/22155490/">studi tahun 2012</a></li>
+<li>Penjelasan "darah pindah dari otak ke perut" sudah ditinggalkan: <a href="https://my.clevelandclinic.org/health/symptoms/food-coma">Cleveland Clinic</a>. Riset soal aliran darah sehabis makan masih terbatas.</li>
+<li>Tidur 10 menit paling cepat memulihkan kewaspadaan dibanding 5, 20, dan 30 menit. Pesertanya cuma 24 orang dewasa muda yang kurang tidur: <a href="https://pubmed.ncbi.nlm.nih.gov/16796222/">studi tahun 2006</a></li>
+</ul></details>
+<details><summary>Naskah lengkap</summary><div id="script"></div></details></section>
+<section id="stage" aria-label="Pemutar video"><div id="film"><canvas id="c" width="720" height="1280"></canvas><button id="big" disabled><span id="msg">Masak nasi...</span></button></div>
+<div id="bar"><button id="play" disabled>Putar</button><input id="seek" type="range" min="0" max="60" step="0.05" value="0" aria-label="Posisi video"><span id="time">0:00</span></div></section></main>
+<audio id="a"></audio>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"}}</script>
+<script type="module">
+const $=i=>document.getElementById(i),a=$('a'),msg=$('msg');
+try{
+  const [{createFilm},{default:data}]=await Promise.all([import('./film.js'),import('./data.js')]);
+  const q=await fetch('suara.mp3');if(!q.ok)throw Error('audio '+q.status);a.src=URL.createObjectURL(new Blob([await q.arrayBuffer()],{type:'audio/mpeg'}));
+  const film=await createFilm($('c'),data),C=Object.fromEntries(data.cues.map(c=>[c.id,c])),name={dimas:'Dimas',asih:'Bu Asih',ratna:'Bu Ratna',perut:'Perut',sinta:'Sinta',codet:'Codet',bayu:'Bayu',ujang:'Ujang',arga:'Arga'};
+  let stop=null,poster=true;film.render(C.a2.b-.1);
+  const fmt=t=>'0:'+String(Math.floor(t)).padStart(2,'0');
+  function loop(){if(a.paused)return;const t=a.currentTime;if(stop!=null&&t>=stop){a.pause();stop=null}film.render(t);$('seek').value=t;$('time').textContent=fmt(t);requestAnimationFrame(loop)}
+  const go=(from,to=null)=>{stop=to;if(from!=null)a.currentTime=from;poster=false;a.play().catch(()=>{msg.textContent='Suara gagal diputar, coba lagi'})};
+  const toggle=()=>a.paused?go(a.ended||a.currentTime>59.8?0:null):a.pause();
+  a.onplay=()=>{$('big').hidden=true;$('play').textContent='Jeda';requestAnimationFrame(loop)};
+  a.onpause=()=>{$('play').textContent='Putar'};a.onended=()=>{$('play').textContent='Ulangi'};
+  $('big').onclick=toggle;$('play').onclick=toggle;$('c').onclick=toggle;
+  $('seek').oninput=e=>{stop=null;const t=+e.target.value;a.currentTime=t;$('big').hidden=true;film.render(t);$('time').textContent=fmt(t)};
+  [['Dimas','Karyawan teladan, jiwanya resign.','a5','a5'],['Codet','Preman parkir yang ikut nyari pelaku.','a8','a8'],['Bayu','Paling kalem, bahkan pas orang lain panik.','b2','b2'],['Ujang','Ketawa duluan sebelum lawakannya selesai.','b5','b5']].forEach(([n,d,x,y])=>{const l=document.createElement('li');l.innerHTML=`<button><span><b>${n}</b>${d}</span><i>Dengar</i></button>`;l.firstChild.onclick=()=>go(Math.max(0,C[x].a-.12),C[y].b+.3);$('cast').append(l)});
+  data.cues.forEach(c=>{const b=document.createElement('button');for(const x of[fmt(c.a),name[c.char],c.text]){const s=document.createElement('span');s.textContent=x;b.append(s)}b.onclick=()=>go(Math.max(0,c.a-.12));$('script').append(b)});
+  $('big').disabled=$('play').disabled=false;msg.textContent='Putar';
+}catch(e){console.error(e);msg.textContent='Video 3D tidak bisa dimuat di browser ini'}
+</script></body></html>

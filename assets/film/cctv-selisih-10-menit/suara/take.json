@@ -1,0 +1,1757 @@
+{
+ "D01": {
+  "take": "D01_1.wav",
+  "durasi": 2.08,
+  "jendela": 3.0,
+  "jelas": 1.0,
+  "nada": 237,
+  "terdengar": "Lah! Masih di situ!",
+  "kata": [
+   [
+    "Lah!",
+    0.0,
+    0.32
+   ],
+   [
+    "Masih",
+    0.82,
+    1.42
+   ],
+   [
+    "di",
+    1.42,
+    1.52
+   ],
+   [
+    "situ!",
+    1.52,
+    1.8
+   ]
+  ]
+ },
+ "D02": {
+  "take": "D02_0.wav",
+  "durasi": 1.87,
+  "jendela": 2.5,
+  "jelas": 1.0,
+  "nada": 271,
+  "terdengar": "Ayo, jatoh, coba!",
+  "kata": [
+   [
+    "Ayo,",
+    0.0,
+    0.32
+   ],
+   [
+    "jatoh,",
+    0.64,
+    1.18
+   ],
+   [
+    "coba!",
+    1.42,
+    1.72
+   ]
+  ]
+ },
+ "D03": {
+  "take": "D03_1.wav",
+  "durasi": 1.7,
+  "jendela": 2.5,
+  "jelas": 1.0,
+  "nada": 256,
+  "terdengar": "Jam 2, kurang satu.",
+  "kata": [
+   [
+    "Jam",
+    0.0,
+    0.26
+   ],
+   [
+    "2,",
+    0.26,
+    0.56
+   ],
+   [
+    "kurang",
+    0.82,
+    1.18
+   ],
+   [
+    "satu.",
+    1.18,
+    1.46
+   ]
+  ]
+ },
+ "D04": {
+  "take": "D04_3.wav",
+  "durasi": 2.24,
+  "jendela": 4.0,
+  "jelas": 1.0,
+  "nada": 291,
+  "terdengar": "Gue tau duluan sepuluh menit, Yen.",
+  "kata": [
+   [
+    "Gue",
+    0.0,
+    0.1
+   ],
+   [
+    "tau",
+    0.1,
+    0.38
+   ],
+   [
+    "duluan",
+    0.38,
+    0.84
+   ],
+   [
+    "sepuluh",
+    0.84,
+    1.32
+   ],
+   [
+    "menit,",
+    1.32,
+    1.76
+   ],
+   [
+    "Yen.",
+    1.78,
+    2.16
+   ]
+  ]
+ },
+ "D05": {
+  "take": "D05_1.wav",
+  "durasi": 1.56,
+  "jendela": 3.0,
+  "jelas": 1.0,
+  "nada": 271,
+  "terdengar": "Sini! Kering nih!",
+  "kata": [
+   [
+    "Sini!",
+    0.0,
+    0.38
+   ],
+   [
+    "Kering",
+    0.82,
+    1.22
+   ],
+   [
+    "nih!",
+    1.22,
+    1.4
+   ]
+  ]
+ },
+ "D06": {
+  "take": "D06_3.wav",
+  "durasi": 2.18,
+  "jendela": 4.0,
+  "jelas": 1.0,
+  "nada": 254,
+  "terdengar": "Nah, dari sini gue bisa lihat lu.",
+  "kata": [
+   [
+    "Nah,",
+    0.0,
+    0.22
+   ],
+   [
+    "dari",
+    0.54,
+    0.86
+   ],
+   [
+    "sini",
+    0.86,
+    1.16
+   ],
+   [
+    "gue",
+    1.16,
+    1.36
+   ],
+   [
+    "bisa",
+    1.36,
+    1.56
+   ],
+   [
+    "lihat",
+    1.56,
+    1.8
+   ],
+   [
+    "lu.",
+    1.8,
+    2.02
+   ]
+  ]
+ },
+ "D07": {
+  "take": "D07_2.wav",
+  "durasi": 0.37,
+  "jendela": 2.0,
+  "jelas": 1.0,
+  "nada": 286,
+  "terdengar": "Yen!",
+  "kata": [
+   [
+    "Yen!",
+    0.0,
+    0.26
+   ]
+  ]
+ },
+ "D08": {
+  "take": "D08_2.wav",
+  "durasi": 1.44,
+  "jendela": 2.5,
+  "jelas": 1.0,
+  "nada": 281,
+  "terdengar": "Itu gue?",
+  "kata": [
+   [
+    "Itu",
+    0.0,
+    0.4
+   ],
+   [
+    "gue?",
+    0.4,
+    1.12
+   ]
+  ]
+ },
+ "D09": {
+  "take": "D09_3.wav",
+  "durasi": 1.27,
+  "jendela": 2.5,
+  "jelas": 1.0,
+  "nada": 267,
+  "terdengar": "Jam 2 lewat 10.",
+  "kata": [
+   [
+    "Jam",
+    0.0,
+    0.18
+   ],
+   [
+    "2",
+    0.18,
+    0.4
+   ],
+   [
+    "lewat",
+    0.4,
+    0.72
+   ],
+   [
+    "10.",
+    0.72,
+    0.98
+   ]
+  ]
+ },
+ "D10": {
+  "take": "D10_1.wav",
+  "durasi": 1.12,
+  "jendela": 3.0,
+  "jelas": 1.0,
+  "nada": 262,
+  "terdengar": "Sekarang, baru jam 2.",
+  "kata": [
+   [
+    "Sekarang,",
+    0.0,
+    0.4
+   ],
+   [
+    "baru",
+    0.42,
+    0.56
+   ],
+   [
+    "jam",
+    0.56,
+    0.74
+   ],
+   [
+    "2.",
+    0.74,
+    0.94
+   ]
+  ]
+ },
+ "D11": {
+  "take": "D11_0.wav",
+  "durasi": 1.88,
+  "jendela": 4.0,
+  "jelas": 0.96,
+  "nada": 267,
+  "terdengar": "Tis, ada orang di belakang?",
+  "kata": [
+   [
+    "Tis,",
+    0.0,
+    0.3
+   ],
+   [
+    "ada",
+    0.52,
+    0.86
+   ],
+   [
+    "orang",
+    0.86,
+    1.12
+   ],
+   [
+    "di",
+    1.12,
+    1.28
+   ],
+   [
+    "belakang?",
+    1.28,
+    1.74
+   ]
+  ]
+ },
+ "D12": {
+  "take": "D12_0.wav",
+  "durasi": 1.36,
+  "jendela": 3.0,
+  "jelas": 1.0,
+  "nada": 264,
+  "terdengar": "Masuknya dari sini.",
+  "kata": [
+   [
+    "Masuknya",
+    0.0,
+    0.6
+   ],
+   [
+    "dari",
+    0.6,
+    0.84
+   ],
+   [
+    "sini.",
+    0.84,
+    1.12
+   ]
+  ]
+ },
+ "D13": {
+  "take": "D13_1.wav",
+  "durasi": 1.85,
+  "jendela": 3.0,
+  "jelas": 1.0,
+  "nada": 291,
+  "terdengar": "Kok? Kursinya ikut...",
+  "kata": [
+   [
+    "Kok?",
+    0.0,
+    0.26
+   ],
+   [
+    "Kursinya",
+    0.68,
+    1.4
+   ],
+   [
+    "ikut...",
+    1.4,
+    1.82
+   ]
+  ]
+ },
+ "D14": {
+  "take": "D14_2.wav",
+  "durasi": 1.84,
+  "jendela": 3.0,
+  "jelas": 1.0,
+  "nada": 281,
+  "terdengar": "Oke, gue taruh sini.",
+  "kata": [
+   [
+    "Oke,",
+    0.0,
+    0.38
+   ],
+   [
+    "gue",
+    0.86,
+    1.06
+   ],
+   [
+    "taruh",
+    1.06,
+    1.36
+   ],
+   [
+    "sini.",
+    1.36,
+    1.56
+   ]
+  ]
+ },
+ "D15": {
+  "take": "D15_2.wav",
+  "durasi": 1.96,
+  "jendela": 4.0,
+  "jelas": 0.98,
+  "nada": 271,
+  "terdengar": "Gue disini aja! Nggak keluar!",
+  "kata": [
+   [
+    "Gue",
+    0.0,
+    0.16
+   ],
+   [
+    "disini",
+    0.16,
+    0.5
+   ],
+   [
+    "aja!",
+    0.5,
+    0.78
+   ],
+   [
+    "Nggak",
+    1.18,
+    1.46
+   ],
+   [
+    "keluar!",
+    1.46,
+    1.72
+   ]
+  ]
+ },
+ "D16": {
+  "take": "D16_1.wav",
+  "durasi": 1.97,
+  "jendela": 4.0,
+  "jelas": 1.0,
+  "nada": 239,
+  "terdengar": "Kalau ada orang, ketuk pintunya.",
+  "kata": [
+   [
+    "Kalau",
+    0.0,
+    0.22
+   ],
+   [
+    "ada",
+    0.22,
+    0.46
+   ],
+   [
+    "orang,",
+    0.46,
+    0.76
+   ],
+   [
+    "ketuk",
+    0.96,
+    1.32
+   ],
+   [
+    "pintunya.",
+    1.32,
+    1.74
+   ]
+  ]
+ },
+ "D17": {
+  "take": "D17_2.wav",
+  "durasi": 1.02,
+  "jendela": 2.5,
+  "jelas": 1.0,
+  "nada": 296,
+  "terdengar": "Yen! Sini Yen!",
+  "kata": [
+   [
+    "Yen!",
+    0.0,
+    0.24
+   ],
+   [
+    "Sini",
+    0.36,
+    0.5
+   ],
+   [
+    "Yen!",
+    0.5,
+    0.82
+   ]
+  ]
+ },
+ "D18": {
+  "take": "D18_2.wav",
+  "durasi": 1.15,
+  "jendela": 2.0,
+  "jelas": 0.96,
+  "nada": 271,
+  "terdengar": "Enggak? Udah?",
+  "kata": [
+   [
+    "Enggak?",
+    0.0,
+    0.3
+   ],
+   [
+    "Udah?",
+    0.64,
+    0.98
+   ]
+  ]
+ },
+ "D19": {
+  "take": "D19_0.wav",
+  "durasi": 1.12,
+  "jendela": 3.0,
+  "jelas": 1.0,
+  "nada": 274,
+  "terdengar": "Sama persis!",
+  "kata": [
+   [
+    "Sama",
+    0.0,
+    0.34
+   ],
+   [
+    "persis!",
+    0.34,
+    0.88
+   ]
+  ]
+ },
+ "D20": {
+  "take": "D20_1.wav",
+  "durasi": 0.54,
+  "jendela": 1.0,
+  "jelas": 1.0,
+  "nada": 291,
+  "terdengar": "Bang!",
+  "kata": [
+   [
+    "Bang!",
+    0.0,
+    0.3
+   ]
+  ]
+ },
+ "D21": {
+  "take": "D21_0.wav",
+  "durasi": 2.0,
+  "jendela": 3.75,
+  "jelas": 0.98,
+  "nada": 258,
+  "terdengar": "Jangan percaya sama yang dilayar.",
+  "kata": [
+   [
+    "Jangan",
+    0.0,
+    0.32
+   ],
+   [
+    "percaya",
+    0.32,
+    0.78
+   ],
+   [
+    "sama",
+    0.78,
+    1.06
+   ],
+   [
+    "yang",
+    1.06,
+    1.38
+   ],
+   [
+    "dilayar.",
+    1.38,
+    1.92
+   ]
+  ]
+ },
+ "D22": {
+  "take": "D22_2.wav",
+  "durasi": 3.18,
+  "jendela": 5.5,
+  "jelas": 1.0,
+  "nada": 274,
+  "terdengar": "Gue udah 37 kali gagal nyelametin kita.",
+  "kata": [
+   [
+    "Gue",
+    0.0,
+    0.18
+   ],
+   [
+    "udah",
+    0.18,
+    0.46
+   ],
+   [
+    "37",
+    0.46,
+    1.16
+   ],
+   [
+    "kali",
+    1.16,
+    1.62
+   ],
+   [
+    "gagal",
+    1.62,
+    2.06
+   ],
+   [
+    "nyelametin",
+    2.06,
+    2.54
+   ],
+   [
+    "kita.",
+    2.54,
+    2.88
+   ]
+  ]
+ },
+ "D23": {
+  "take": "D23_1.wav",
+  "durasi": 0.97,
+  "jendela": 1.5,
+  "jelas": 1.0,
+  "nada": 232,
+  "terdengar": "Kita siapa?",
+  "kata": [
+   [
+    "Kita",
+    0.0,
+    0.2
+   ],
+   [
+    "siapa?",
+    0.2,
+    0.68
+   ]
+  ]
+ },
+ "D24": {
+  "take": "D24_0.wav",
+  "durasi": 1.52,
+  "jendela": 2.5,
+  "jelas": 0.94,
+  "nada": 286,
+  "terdengar": "Tobah selipin dulu, KTP.",
+  "kata": [
+   [
+    "Tobah",
+    0.0,
+    0.28
+   ],
+   [
+    "selipin",
+    0.28,
+    0.64
+   ],
+   [
+    "dulu,",
+    0.64,
+    0.82
+   ],
+   [
+    "KTP.",
+    0.94,
+    1.22
+   ]
+  ]
+ },
+ "D25": {
+  "take": "D25_3.wav",
+  "durasi": 1.72,
+  "jendela": 2.25,
+  "jelas": 1.0,
+  "nada": 219,
+  "terdengar": "KTP gue di dompet, lu, Bang.",
+  "kata": [
+   [
+    "KTP",
+    0.0,
+    0.34
+   ],
+   [
+    "gue",
+    0.34,
+    0.58
+   ],
+   [
+    "di",
+    0.58,
+    0.8
+   ],
+   [
+    "dompet,",
+    0.8,
+    1.22
+   ],
+   [
+    "lu,",
+    1.3,
+    1.38
+   ],
+   [
+    "Bang.",
+    1.46,
+    1.56
+   ]
+  ]
+ },
+ "D26": {
+  "take": "D26_2.wav",
+  "durasi": 0.99,
+  "jendela": 1.5,
+  "jelas": 1.0,
+  "nada": 211,
+  "terdengar": "Apaan sih?",
+  "kata": [
+   [
+    "Apaan",
+    0.0,
+    0.6
+   ],
+   [
+    "sih?",
+    0.6,
+    0.8
+   ]
+  ]
+ },
+ "D27": {
+  "take": "D27_0.wav",
+  "durasi": 4.84,
+  "jendela": 5.5,
+  "jelas": 1.0,
+  "nada": 237,
+  "terdengar": "Denger kulkasnya, bentar lagi mati. Tiga, dua, satu.",
+  "kata": [
+   [
+    "Denger",
+    0.0,
+    0.36
+   ],
+   [
+    "kulkasnya,",
+    0.36,
+    0.86
+   ],
+   [
+    "bentar",
+    1.3,
+    1.72
+   ],
+   [
+    "lagi",
+    1.72,
+    1.9
+   ],
+   [
+    "mati.",
+    1.9,
+    2.6
+   ],
+   [
+    "Tiga,",
+    2.6,
+    3.12
+   ],
+   [
+    "dua,",
+    3.38,
+    3.84
+   ],
+   [
+    "satu.",
+    4.34,
+    4.6
+   ]
+  ]
+ },
+ "D28": {
+  "take": "D28_3.wav",
+  "durasi": 1.53,
+  "jendela": 3.0,
+  "jelas": 1.0,
+  "nada": 286,
+  "terdengar": "Lu dari tadi ngintip gue?",
+  "kata": [
+   [
+    "Lu",
+    0.0,
+    0.16
+   ],
+   [
+    "dari",
+    0.16,
+    0.38
+   ],
+   [
+    "tadi",
+    0.38,
+    0.68
+   ],
+   [
+    "ngintip",
+    0.68,
+    1.08
+   ],
+   [
+    "gue?",
+    1.08,
+    1.26
+   ]
+  ]
+ },
+ "D29": {
+  "take": "D29_2.wav",
+  "durasi": 2.03,
+  "jendela": 4.0,
+  "jelas": 0.97,
+  "nada": 267,
+  "terdengar": "Gue juga yang masang lab di gagang itu.",
+  "kata": [
+   [
+    "Gue",
+    0.0,
+    0.16
+   ],
+   [
+    "juga",
+    0.16,
+    0.42
+   ],
+   [
+    "yang",
+    0.42,
+    0.7
+   ],
+   [
+    "masang",
+    0.7,
+    1.04
+   ],
+   [
+    "lab",
+    1.04,
+    1.2
+   ],
+   [
+    "di",
+    1.2,
+    1.38
+   ],
+   [
+    "gagang",
+    1.38,
+    1.7
+   ],
+   [
+    "itu.",
+    1.7,
+    1.86
+   ]
+  ]
+ },
+ "D30": {
+  "take": "D30_1.wav",
+  "durasi": 1.79,
+  "jendela": 3.5,
+  "jelas": 0.99,
+  "nada": 242,
+  "terdengar": "Tangan lu udah ditombol kuning kan?",
+  "kata": [
+   [
+    "Tangan",
+    0.0,
+    0.26
+   ],
+   [
+    "lu",
+    0.26,
+    0.46
+   ],
+   [
+    "udah",
+    0.46,
+    0.64
+   ],
+   [
+    "ditombol",
+    0.64,
+    1.04
+   ],
+   [
+    "kuning",
+    1.04,
+    1.38
+   ],
+   [
+    "kan?",
+    1.38,
+    1.54
+   ]
+  ]
+ },
+ "D31": {
+  "take": "D31_3.wav",
+  "durasi": 2.72,
+  "jendela": 3.5,
+  "jelas": 0.98,
+  "nada": 283,
+  "terdengar": "Gue Jato, lu pencet. Balik lagi!",
+  "kata": [
+   [
+    "Gue",
+    0.0,
+    0.16
+   ],
+   [
+    "Jato,",
+    0.16,
+    0.62
+   ],
+   [
+    "lu",
+    0.9,
+    1.0
+   ],
+   [
+    "pencet.",
+    1.0,
+    1.6
+   ],
+   [
+    "Balik",
+    1.72,
+    2.18
+   ],
+   [
+    "lagi!",
+    2.18,
+    2.46
+   ]
+  ]
+ },
+ "D32": {
+  "take": "D32_0.wav",
+  "durasi": 1.5,
+  "jendela": 3.0,
+  "jelas": 1.0,
+  "nada": 232,
+  "terdengar": "Yang pegang pisau siapa?",
+  "kata": [
+   [
+    "Yang",
+    0.0,
+    0.22
+   ],
+   [
+    "pegang",
+    0.22,
+    0.6
+   ],
+   [
+    "pisau",
+    0.6,
+    0.98
+   ],
+   [
+    "siapa?",
+    0.98,
+    1.3
+   ]
+  ]
+ },
+ "D33": {
+  "take": "D33_2.wav",
+  "durasi": 1.29,
+  "jendela": 3.0,
+  "jelas": 0.96,
+  "nada": 278,
+  "terdengar": "Ko, gue juga...",
+  "kata": [
+   [
+    "Ko,",
+    0.0,
+    0.16
+   ],
+   [
+    "gue",
+    0.6,
+    0.86
+   ],
+   [
+    "juga...",
+    0.86,
+    1.26
+   ]
+  ]
+ },
+ "D34": {
+  "take": "D34_3.wav",
+  "durasi": 1.73,
+  "jendela": 2.5,
+  "jelas": 1.0,
+  "nada": 262,
+  "terdengar": "Bang, lihat gue dulu!",
+  "kata": [
+   [
+    "Bang,",
+    0.0,
+    0.2
+   ],
+   [
+    "lihat",
+    0.66,
+    1.0
+   ],
+   [
+    "gue",
+    1.0,
+    1.24
+   ],
+   [
+    "dulu!",
+    1.24,
+    1.54
+   ]
+  ]
+ },
+ "D35": {
+  "take": "D35_1.wav",
+  "durasi": 1.17,
+  "jendela": 3.0,
+  "jelas": 1.0,
+  "nada": 239,
+  "terdengar": "Itu darah siapa?",
+  "kata": [
+   [
+    "Itu",
+    0.0,
+    0.24
+   ],
+   [
+    "darah",
+    0.24,
+    0.68
+   ],
+   [
+    "siapa?",
+    0.68,
+    0.96
+   ]
+  ]
+ },
+ "D36": {
+  "take": "D36_1.wav",
+  "durasi": 2.59,
+  "jendela": 3.5,
+  "jelas": 0.98,
+  "nada": 242,
+  "terdengar": "Darah gue, kenarak pas mau nolong!",
+  "kata": [
+   [
+    "Darah",
+    0.0,
+    0.4
+   ],
+   [
+    "gue,",
+    0.4,
+    0.62
+   ],
+   [
+    "kenarak",
+    1.02,
+    1.42
+   ],
+   [
+    "pas",
+    1.42,
+    1.8
+   ],
+   [
+    "mau",
+    1.8,
+    2.0
+   ],
+   [
+    "nolong!",
+    2.0,
+    2.44
+   ]
+  ]
+ },
+ "D37": {
+  "take": "D37_0.wav",
+  "durasi": 1.45,
+  "jendela": 3.0,
+  "jelas": 1.0,
+  "nada": 271,
+  "terdengar": "Terus gue ngapain sama lu?",
+  "kata": [
+   [
+    "Terus",
+    0.0,
+    0.24
+   ],
+   [
+    "gue",
+    0.24,
+    0.38
+   ],
+   [
+    "ngapain",
+    0.38,
+    0.8
+   ],
+   [
+    "sama",
+    0.8,
+    0.96
+   ],
+   [
+    "lu?",
+    0.96,
+    1.26
+   ]
+  ]
+ },
+ "D38": {
+  "take": "D38_2.wav",
+  "durasi": 2.08,
+  "jendela": 3.25,
+  "jelas": 0.93,
+  "nada": 244,
+  "terdengar": "Gue enggak tahu, lu ke burung ulang!",
+  "kata": [
+   [
+    "Gue",
+    0.0,
+    0.16
+   ],
+   [
+    "enggak",
+    0.16,
+    0.34
+   ],
+   [
+    "tahu,",
+    0.34,
+    0.72
+   ],
+   [
+    "lu",
+    1.1,
+    1.26
+   ],
+   [
+    "ke",
+    1.26,
+    1.38
+   ],
+   [
+    "burung",
+    1.38,
+    1.66
+   ],
+   [
+    "ulang!",
+    1.66,
+    1.98
+   ]
+  ]
+ },
+ "D39": {
+  "take": "D39_3.wav",
+  "durasi": 2.08,
+  "jendela": 3.5,
+  "jelas": 1.0,
+  "nada": 254,
+  "terdengar": "Sekali aja, Bang! Tunggu gue bangun!",
+  "kata": [
+   [
+    "Sekali",
+    0.0,
+    0.36
+   ],
+   [
+    "aja,",
+    0.36,
+    0.56
+   ],
+   [
+    "Bang!",
+    0.68,
+    0.78
+   ],
+   [
+    "Tunggu",
+    1.18,
+    1.46
+   ],
+   [
+    "gue",
+    1.46,
+    1.62
+   ],
+   [
+    "bangun!",
+    1.62,
+    1.96
+   ]
+  ]
+ },
+ "D40": {
+  "take": "D40_1.wav",
+  "durasi": 0.5,
+  "jendela": 1.5,
+  "jelas": 0.8,
+  "nada": 258,
+  "terdengar": "Oy, Yen!",
+  "kata": [
+   [
+    "Oy,",
+    0.0,
+    0.2
+   ],
+   [
+    "Yen!",
+    0.2,
+    0.36
+   ]
+  ]
+ },
+ "D41": {
+  "take": "D41_0.wav",
+  "durasi": 2.71,
+  "jendela": 3.5,
+  "jelas": 1.0,
+  "nada": 291,
+  "terdengar": "Kakinya, Bang, nyangkut plastik.",
+  "kata": [
+   [
+    "Kakinya,",
+    0.0,
+    0.46
+   ],
+   [
+    "Bang,",
+    0.58,
+    0.86
+   ],
+   [
+    "nyangkut",
+    1.62,
+    2.18
+   ],
+   [
+    "plastik.",
+    2.18,
+    2.68
+   ]
+  ]
+ },
+ "D42": {
+  "take": "D42_1.wav",
+  "durasi": 2.31,
+  "jendela": 3.0,
+  "jelas": 0.96,
+  "nada": 276,
+  "terdengar": "Ambilin pisau paket, dilachi.",
+  "kata": [
+   [
+    "Ambilin",
+    0.0,
+    0.5
+   ],
+   [
+    "pisau",
+    0.5,
+    0.9
+   ],
+   [
+    "paket,",
+    0.9,
+    1.42
+   ],
+   [
+    "dilachi.",
+    1.64,
+    2.06
+   ]
+  ]
+ },
+ "D43": {
+  "take": "D43_0.wav",
+  "durasi": 0.82,
+  "jendela": 3.0,
+  "jelas": 1.0,
+  "nada": 242,
+  "terdengar": "Yang ini!",
+  "kata": [
+   [
+    "Yang",
+    0.0,
+    0.26
+   ],
+   [
+    "ini!",
+    0.26,
+    0.48
+   ]
+  ]
+ },
+ "D44": {
+  "take": "D44_2.wav",
+  "durasi": 2.12,
+  "jendela": 4.5,
+  "jelas": 0.98,
+  "nada": 219,
+  "terdengar": "Yen, sini nak, pelan -pelan.",
+  "kata": [
+   [
+    "Yen,",
+    0.0,
+    0.3
+   ],
+   [
+    "sini",
+    0.66,
+    1.0
+   ],
+   [
+    "nak,",
+    1.0,
+    1.22
+   ],
+   [
+    "pelan",
+    1.5,
+    1.78
+   ],
+   [
+    "-pelan.",
+    1.78,
+    2.02
+   ]
+  ]
+ },
+ "D45": {
+  "take": "D45_0.wav",
+  "durasi": 1.26,
+  "jendela": 1.5,
+  "jelas": 1.0,
+  "nada": 276,
+  "terdengar": "Eh? Eh? Eh?",
+  "kata": [
+   [
+    "Eh?",
+    0.0,
+    0.16
+   ],
+   [
+    "Eh?",
+    0.42,
+    0.62
+   ],
+   [
+    "Eh?",
+    0.9,
+    1.1
+   ]
+  ]
+ },
+ "D46": {
+  "take": "D46_1.wav",
+  "durasi": 1.21,
+  "jendela": 2.25,
+  "jelas": 1.0,
+  "nada": 235,
+  "terdengar": "Awas rodanya!",
+  "kata": [
+   [
+    "Awas",
+    0.0,
+    0.48
+   ],
+   [
+    "rodanya!",
+    0.48,
+    1.0
+   ]
+  ]
+ },
+ "D47": {
+  "take": "D47_1.wav",
+  "durasi": 1.53,
+  "jendela": 1.75,
+  "jelas": 1.0,
+  "nada": 216,
+  "terdengar": "Tahan! Tahan!",
+  "kata": [
+   [
+    "Tahan!",
+    0.0,
+    0.54
+   ],
+   [
+    "Tahan!",
+    0.86,
+    1.44
+   ]
+  ]
+ },
+ "D48": {
+  "take": "D48_2.wav",
+  "durasi": 0.45,
+  "jendela": 1.25,
+  "jelas": 1.0,
+  "nada": 296,
+  "terdengar": "Bang!",
+  "kata": [
+   [
+    "Bang!",
+    0.0,
+    0.2
+   ]
+  ]
+ },
+ "D49": {
+  "take": "D49_0.wav",
+  "durasi": 1.59,
+  "jendela": 3.5,
+  "jelas": 0.97,
+  "nada": 267,
+  "terdengar": "Aduh, dengul gue!",
+  "kata": [
+   [
+    "Aduh,",
+    0.0,
+    0.6
+   ],
+   [
+    "dengul",
+    0.66,
+    1.02
+   ],
+   [
+    "gue!",
+    1.02,
+    1.26
+   ]
+  ]
+ },
+ "D50": {
+  "take": "D50_2.wav",
+  "durasi": 1.15,
+  "jendela": 2.0,
+  "jelas": 1.0,
+  "nada": 274,
+  "terdengar": "Lu? Hidup?",
+  "kata": [
+   [
+    "Lu?",
+    0.0,
+    0.24
+   ],
+   [
+    "Hidup?",
+    0.64,
+    1.04
+   ]
+  ]
+ },
+ "D51": {
+  "take": "D51_1.wav",
+  "durasi": 1.36,
+  "jendela": 2.5,
+  "jelas": 1.0,
+  "nada": 262,
+  "terdengar": "Ya baru sempet bangun!",
+  "kata": [
+   [
+    "Ya",
+    0.0,
+    0.14
+   ],
+   [
+    "baru",
+    0.14,
+    0.42
+   ],
+   [
+    "sempet",
+    0.42,
+    0.78
+   ],
+   [
+    "bangun!",
+    0.78,
+    1.16
+   ]
+  ]
+ },
+ "D52": {
+  "take": "D52_2.wav",
+  "durasi": 0.46,
+  "jendela": 1.5,
+  "jelas": 1.0,
+  "nada": 294,
+  "terdengar": "Bang!",
+  "kata": [
+   [
+    "Bang!",
+    0.0,
+    0.2
+   ]
+  ]
+ },
+ "D53": {
+  "take": "D53_2.wav",
+  "durasi": 0.86,
+  "jendela": 1.5,
+  "jelas": 1.0,
+  "nada": 265,
+  "terdengar": "Gue di sini.",
+  "kata": [
+   [
+    "Gue",
+    0.0,
+    0.18
+   ],
+   [
+    "di",
+    0.18,
+    0.34
+   ],
+   [
+    "sini.",
+    0.34,
+    0.58
+   ]
+  ]
+ },
+ "D54": {
+  "take": "D54_3.wav",
+  "durasi": 1.18,
+  "jendela": 3.5,
+  "jelas": 0.98,
+  "nada": 254,
+  "terdengar": "Tadi lu disebelah gue!",
+  "kata": [
+   [
+    "Tadi",
+    0.0,
+    0.22
+   ],
+   [
+    "lu",
+    0.22,
+    0.34
+   ],
+   [
+    "disebelah",
+    0.34,
+    0.82
+   ],
+   [
+    "gue!",
+    0.82,
+    0.94
+   ]
+  ]
+ },
+ "D55": {
+  "take": "D55_0.wav",
+  "durasi": 1.29,
+  "jendela": 2.25,
+  "jelas": 1.0,
+  "nada": 320,
+  "terdengar": "Gue balikin, ya?",
+  "kata": [
+   [
+    "Gue",
+    0.0,
+    0.14
+   ],
+   [
+    "balikin,",
+    0.14,
+    0.7
+   ],
+   [
+    "ya?",
+    0.9,
+    1.1
+   ]
+  ]
+ },
+ "D56": {
+  "take": "D56_0.wav",
+  "durasi": 2.68,
+  "jendela": 4.0,
+  "jelas": 1.0,
+  "nada": 219,
+  "terdengar": "Jangan, bangkunya aja Bang, geser dikit.",
+  "kata": [
+   [
+    "Jangan,",
+    0.0,
+    0.44
+   ],
+   [
+    "bangkunya",
+    0.66,
+    1.14
+   ],
+   [
+    "aja",
+    1.14,
+    1.36
+   ],
+   [
+    "Bang,",
+    1.36,
+    1.62
+   ],
+   [
+    "geser",
+    1.92,
+    2.24
+   ],
+   [
+    "dikit.",
+    2.24,
+    2.54
+   ]
+  ]
+ },
+ "D57": {
+  "take": "D57_0.wav",
+  "durasi": 0.83,
+  "jendela": 1.25,
+  "jelas": 1.0,
+  "nada": 263,
+  "terdengar": "Ke Sini!",
+  "kata": [
+   [
+    "Ke",
+    0.0,
+    0.14
+   ],
+   [
+    "Sini!",
+    0.14,
+    0.48
+   ]
+  ]
+ },
+ "D58": {
+  "take": "D58_0.wav",
+  "durasi": 2.47,
+  "jendela": 3.25,
+  "jelas": 1.0,
+  "nada": 248,
+  "terdengar": "Dikit lagi, gue cuma lihat topi lu.",
+  "kata": [
+   [
+    "Dikit",
+    0.0,
+    0.28
+   ],
+   [
+    "lagi,",
+    0.28,
+    0.6
+   ],
+   [
+    "gue",
+    1.0,
+    1.2
+   ],
+   [
+    "cuma",
+    1.2,
+    1.48
+   ],
+   [
+    "lihat",
+    1.48,
+    1.8
+   ],
+   [
+    "topi",
+    1.8,
+    2.18
+   ],
+   [
+    "lu.",
+    2.18,
+    2.3
+   ]
+  ]
+ },
+ "D59": {
+  "take": "D59_1.wav",
+  "durasi": 0.78,
+  "jendela": 1.5,
+  "jelas": 1.0,
+  "nada": 225,
+  "terdengar": "Segini!",
+  "kata": [
+   [
+    "Segini!",
+    0.0,
+    0.6
+   ]
+  ]
+ },
+ "D60": {
+  "take": "D60_1.wav",
+  "durasi": 1.72,
+  "jendela": 2.5,
+  "jelas": 1.0,
+  "nada": 226,
+  "terdengar": "Nah, kelihatan.",
+  "kata": [
+   [
+    "Nah,",
+    0.0,
+    0.3
+   ],
+   [
+    "kelihatan.",
+    0.9,
+    1.6
+   ]
+  ]
+ }
+}

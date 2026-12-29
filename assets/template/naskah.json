@@ -1,0 +1,25 @@
+{
+  "judul": "Janji Jam Dua",
+  "bahasa": "id",
+  "musik": [[0, "manis"], ["b1", "kocak"]],
+  "musik_diam": [["a3", "a4:dikit"]],
+  "hujan": [],
+  "efek": [
+    {"di": 0, "jenis": "naik"},
+    {"di": "a3:lima", "jenis": "buk", "keras": 0.8},
+    {"di": "a4:dikit", "jenis": "ding"},
+    {"di": "b1", "jenis": "wus", "geser": -0.35},
+    {"di": "b1:maaf", "jenis": "plop"},
+    {"di": "b2:jam", "jenis": "turun"},
+    {"di": "akhir", "jenis": "simbal"}
+  ],
+  "ekor": 2.4,
+  "baris": [
+    {"id": "a1", "siapa": "codet", "teks": "Neng, kopinya udah dingin dari tadi.", "gaya": "deep bass man, slow, gruff, caring", "jeda": 1.0},
+    {"id": "a2", "siapa": "rara", "teks": "Nggak apa-apa, Bang. Saya nunggu orang. Janjinya jam dua.", "gaya": "calm, patient, a little too confident"},
+    {"id": "a3", "siapa": "codet", "teks": "Sekarang jam lima.", "gaya": "deep bass man, deadpan, slow", "jeda": 0.5},
+    {"id": "a4", "siapa": "rara", "batin": true, "teks": "Berarti tinggal dikit lagi.", "gaya": "whispering to herself, stubborn, deadpan", "jeda": 0.6},
+    {"id": "b1", "siapa": "senja", "teks": "Maaf telat! Aku kebanyakan lihat hujan.", "gaya": "out of breath, dramatic, apologetic", "jeda": 0.9},
+    {"id": "b2", "siapa": "rara", "teks": "Tiga jam?! Hujannya aja udah pulang!", "gaya": "scolding, fed up, funny", "jeda": 0.3}
+  ]
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html><!-- © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md -->
+<html lang="id"><head><meta charset="utf-8"><title>Lantai Tujuh</title>
+<meta name="claude:search" content="Film pendek misteri 3D berdurasi 60 detik dalam bahasa Indonesia tentang kejanggalan kematian Galang. Penonton memutar film vertikal 9:16 dengan dialog bersuara, mencoba suara tiap karakter, dan lompat ke dialog lewat naskah. Tampilannya poster merah dengan player film. Nama lain: short thriller, animasi 3D, mockup video TikTok atau Reels.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark;--red:#b5121f;--deep:#5f0912;--ink:#fff4ee;--cut:#ffe9c9}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--red);color:var(--ink);font:17px/1.5 Barlow,Arial,sans-serif;overflow-x:clip}
+main{max-width:1160px;margin:auto;padding:clamp(20px,4vw,48px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(24px,5vw,72px);align-items:center;min-height:100vh}
+h1{font:800 clamp(52px,9vw,104px)/.88 "Barlow Condensed","Arial Narrow",Arial,sans-serif;margin:0 0 18px}
+h2{font:700 28px/1.1 "Barlow Condensed","Arial Narrow",Arial,sans-serif;margin:32px 0 6px}
+p{margin:0 0 14px;max-width:46ch}
+#film{position:relative;aspect-ratio:9/16;background:#0b0608;border-radius:10px;overflow:hidden;box-shadow:0 26px 60px #3a040a}
+canvas{width:100%;height:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer;border:0;min-height:44px}
+:focus-visible{outline:3px solid var(--cut);outline-offset:2px}
+#big{position:absolute;inset:0;width:100%;background:linear-gradient(#0000 45%,#0b0608dd);display:grid;place-items:end center;padding-bottom:22%;font:800 34px/1 "Barlow Condensed","Arial Narrow",Arial}
+#big span{background:var(--ink);color:var(--deep);padding:14px 30px;border-radius:999px}#big[hidden]{display:none}
+#bar{display:flex;gap:10px;align-items:center;margin-top:12px}#bar button{background:var(--deep);border-radius:8px;padding:0 16px;font-weight:700}
+#seek{flex:1;height:44px;accent-color:var(--ink)}#time{font-variant-numeric:tabular-nums;min-width:3.2em;text-align:right}
+#cast{list-style:none;margin:0;padding:0}#cast li{border-top:1px solid #ffffff40}#cast button{display:flex;width:100%;gap:14px;align-items:center;justify-content:space-between;background:none;text-align:left;padding:12px 0}
+#cast b{font:700 25px/1.1 "Barlow Condensed","Arial Narrow",Arial;display:block}#cast i{font-style:normal;flex:none;background:var(--deep);border-radius:8px;padding:9px 14px;font-weight:700;font-size:15px}
+details{margin-top:24px;border-top:1px solid #ffffff40}summary{cursor:pointer;padding:12px 0;font-weight:700;min-height:44px}
+#script button{display:grid;grid-template-columns:44px 66px minmax(0,1fr);gap:8px;width:100%;text-align:left;background:none;padding:9px 0;font-size:16px}#script button:hover,#cast button:hover{background:#ffffff14}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr);align-items:start}#stage{order:-1;max-width:400px;width:100%;margin:auto}}
+</style></head><body>
+<main><section><h1>Lantai Tujuh</h1>
+<p>Galang jatuh dari atap rusun. Jam tangannya ada di tangan yang salah, dan dua jam setelah dia dinyatakan meninggal, satpam melihatnya lewat sambil senyum.</p>
+<p>Film misteri 3D, 60 detik. Pakai headphone. Semua tokoh dan kejadian fiksi.</p>
+<h2>Dengar karakternya</h2><ul id="cast"></ul>
+<details><summary>Naskah lengkap (isinya spoiler)</summary><div id="script"></div></details></section>
+<section id="stage" aria-label="Pemutar film"><div id="film"><canvas id="c" width="720" height="1280"></canvas><button id="big" disabled><span id="msg">Menyiapkan adegan...</span></button></div>
+<div id="bar"><button id="play" disabled>Putar</button><input id="seek" type="range" min="0" max="60" step="0.05" value="0" aria-label="Posisi film"><span id="time">0:00</span></div></section></main>
+<audio id="a"></audio>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"}}</script>
+<script type="module">
+const $=i=>document.getElementById(i),a=$('a'),msg=$('msg');
+try{
+  const [{createFilm},{default:data}]=await Promise.all([import('./film.js'),import('./data.js')]);
+  const q=await fetch('suara.mp3');if(!q.ok)throw Error('audio '+q.status);a.src=URL.createObjectURL(new Blob([await q.arrayBuffer()],{type:'audio/mpeg'}));
+  const film=await createFilm($('c'),data),C=Object.fromEntries(data.cues.map(c=>[c.id,c])),name={R:'Raka',S:'Sinta',D:'Darmo',G:'Galang'};
+  let stop=null,poster=true;film.render(C.r4.a-.12);
+  const fmt=t=>'0:'+String(Math.floor(t)).padStart(2,'0');
+  function loop(){if(a.paused)return;const t=a.currentTime;if(stop!=null&&t>=stop){a.pause();stop=null}film.render(t);$('seek').value=t;$('time').textContent=fmt(t);requestAnimationFrame(loop)}
+  const go=(from,to=null)=>{stop=to;if(from!=null)a.currentTime=from;poster=false;a.play().catch(()=>{msg.textContent='Suara gagal diputar, coba lagi'})};
+  const toggle=()=>a.paused?go(a.ended||a.currentTime>59.8?0:null):a.pause();
+  a.onplay=()=>{$('big').hidden=true;$('play').textContent='Jeda';requestAnimationFrame(loop)};
+  a.onpause=()=>{$('play').textContent='Putar'};a.onended=()=>{$('play').textContent='Ulangi'};
+  $('big').onclick=toggle;$('play').onclick=toggle;$('c').onclick=toggle;
+  $('seek').oninput=e=>{stop=null;const t=+e.target.value;a.currentTime=t;$('big').hidden=true;film.render(t);$('time').textContent=fmt(t)};
+  [['Detektif Raka','Berat dan capek. Makin tenang, makin seram.','r6','r6'],['Dokter Sinta','Dingin dan lelah, bergema di ruang mayat.','s2','s2'],['Pak Darmo','Satpam tua, panik dan ngos-ngosan.','d1','d2'],['Galang','Santai dan mengejek dari ujung telepon.','g1','g1']].forEach(([n,d,x,y])=>{const l=document.createElement('li');l.innerHTML=`<button><span><b>${n}</b>${d}</span><i>Dengar</i></button>`;l.firstChild.onclick=()=>go(Math.max(0,C[x].a-.12),C[y].b+.3);$('cast').append(l)});
+  data.cues.forEach(c=>{const b=document.createElement('button');for(const x of[fmt(c.a),name[c.who],c.text]){const s=document.createElement('span');s.textContent=x;b.append(s)}b.onclick=()=>go(Math.max(0,c.a-.12));$('script').append(b)});
+  $('big').disabled=$('play').disabled=false;msg.textContent='Putar film';
+}catch(e){console.error(e);msg.textContent='Film 3D tidak bisa dimuat di browser ini'}
+</script></body></html>

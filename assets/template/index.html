@@ -1,0 +1,39 @@
+<!DOCTYPE html><!-- © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md -->
+<html lang="id"><head><meta charset="utf-8"><title>Film 3D</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#ffd9a8;--ink:#33204a;--deep:#5a2a7c;--pop:#ffe98a}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.45 "Baloo 2","Trebuchet MS",sans-serif}
+main{max-width:1100px;margin:auto;padding:clamp(20px,4vw,48px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(24px,5vw,72px);align-items:center;min-height:100vh}
+h1{font-size:clamp(40px,6vw,68px);line-height:.95;font-weight:800;margin:0 0 18px}h2{font-size:26px;font-weight:800;margin:24px 0 6px}
+#film{position:relative;aspect-ratio:9/16;background:#4a2a5a;border-radius:26px;overflow:hidden;box-shadow:0 0 0 8px var(--deep)}canvas{width:100%;height:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer;border:0;min-height:44px}:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+#big{position:absolute;inset:0;width:100%;background:none;display:grid;place-items:end center;padding-bottom:6%;font-size:30px;font-weight:800}#big span{background:var(--pop);padding:8px 28px;border-radius:99px}#big[hidden]{display:none}
+#bar{display:flex;gap:10px;align-items:center;margin-top:20px}#bar button{background:var(--deep);color:#fff;border-radius:14px;padding:0 18px;font-weight:700}#seek{flex:1;height:44px;accent-color:var(--deep)}#time{font-variant-numeric:tabular-nums;font-weight:700}
+#cast{margin:0;padding:0;list-style:none}#cast li{margin-bottom:6px}
+#script button{display:grid;grid-template-columns:44px 100px minmax(0,1fr);gap:8px;width:100%;text-align:left;background:none;padding:6px 0}#script button:hover{background:#ffffff66}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}#stage{order:-1;max-width:400px;width:100%;margin:auto}}
+</style></head><body>
+<main><section><h1 id="judul"></h1><h2>Pemain</h2><ul id="cast"></ul><h2>Naskah</h2><div id="script"></div></section>
+<section id="stage" aria-label="Pemutar film"><div id="film"><canvas id="c" width="720" height="1280"></canvas><button id="big" disabled><span id="msg">Memuat...</span></button></div>
+<div id="bar"><button id="play" disabled>Putar</button><input id="seek" type="range" min="0" step="0.05" value="0" aria-label="Posisi film"><span id="time">0:00</span></div></section></main>
+<audio id="a"></audio>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"}}</script>
+<script type="module">
+const $=i=>document.getElementById(i),a=$('a'),msg=$('msg');
+try{
+  const[{buatFilm},{default:data},{default:cerita}]=await Promise.all([import('./mesin.js'),import('./data.js'),import('./cerita.js')]);
+  document.title=$('judul').textContent=data.judul||'Film 3D';$('seek').max=data.dur;
+  const s=await fetch('suara.mp3');if(!s.ok)throw Error('suara '+s.status);a.src=URL.createObjectURL(new Blob([await s.arrayBuffer()],{type:'audio/mpeg'}));
+  const film=await buatFilm($('c'),data,cerita),fmt=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0'),nama=n=>film.info[n]?.nama||n;
+  film.render(Math.min(data.dur-.1,data.cues[0].a+.6));
+  const loop=()=>{if(a.paused)return;film.render(a.currentTime);$('seek').value=a.currentTime;$('time').textContent=fmt(a.currentTime);requestAnimationFrame(loop)};
+  const go=t=>{if(t!=null)a.currentTime=t;a.play().catch(()=>{msg.textContent='Suara gagal diputar, coba lagi'})},toggle=()=>a.paused?go(a.ended?0:null):a.pause();
+  a.onplay=()=>{$('big').hidden=true;$('play').textContent='Jeda';requestAnimationFrame(loop)};a.onpause=()=>$('play').textContent='Putar';a.onended=()=>$('play').textContent='Ulangi';
+  $('big').onclick=$('play').onclick=$('c').onclick=toggle;$('seek').oninput=e=>{a.currentTime=+e.target.value;$('big').hidden=true;film.render(+e.target.value);$('time').textContent=fmt(+e.target.value)};
+  for(const n of film.pemain){const l=document.createElement('li'),b=document.createElement('b');b.textContent=nama(n)+'. ';l.append(b,film.info[n]?.peran||'');$('cast').append(l)}
+  for(const c of data.cues){const b=document.createElement('button');for(const x of[fmt(c.a),nama(c.char.replace('*',''))+(c.char[0]==='*'?' (batin)':''),c.text]){const q=document.createElement('span');q.textContent=x;b.append(q)}b.onclick=()=>go(Math.max(0,c.a-.12));$('script').append(b)}
+  $('big').disabled=$('play').disabled=false;msg.textContent='Putar';
+}catch(e){console.error(e);msg.textContent='Film 3D nggak bisa dimuat'}
+</script></body></html>

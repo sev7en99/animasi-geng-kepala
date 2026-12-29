@@ -1,0 +1,36 @@
+/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+// FILM: render(frame) mutlak. Urutan: pose bayangan -> siluet -> pose badan -> gambar.
+import {T,V,S,PI,cl,mix,ease,ns,nilai,jalurDunia,mulutDunia,pose,pasang,titik,putarBay,siluet,lapis,setMulut,FPS} from './mesin.js';
+import {bangun} from './set.js';import {KAM,TAMPIL} from './adegan.js';import {BIKIN} from './karakter.js';import DATA from './data.js';
+export {DATA};export const JUMLAH=7200;
+export function buat(canvas,{w=1920,h=1080,ss=1}={}){
+ const ren=new T.WebGLRenderer({canvas,antialias:true,preserveDrawingBuffer:true,powerPreference:'high-performance'});ren.setPixelRatio(ss);ren.setSize(w,h,false);ren.shadowMap.enabled=true;ren.shadowMap.type=T.PCFSoftShadowMap;ren.toneMapping=T.ACESFilmicToneMapping;ren.toneMappingExposure=1.02;
+ const X=bangun(ren),P=X.P,cam=new T.PerspectiveCamera(30,16/9,.03,60),AK={};for(const n of['ojol','asih','lela']){AK[n]=BIKIN[n]();lapis(AK[n])}
+ for(const o of[X.mejaZ,X.mejaW,X.kursiO,X.kursiA,X.kursiW,P.merah,P.polos,P.piring,P.tudung,P.hpA,P.hpO,P.sendok])lapis(o);for(const n in P)P[n].rotation.order='YXZ';
+ const kO0=X.kursiO.position.x;const sj=new T.Scene();sj.background=new T.Color(0);const oj=new T.OrthographicCamera(-16/9,16/9,1,-1,0,2);oj.position.z=1;const jc=document.createElement('canvas');jc.width=1920;jc.height=540;{const g=jc.getContext('2d');g.textAlign='center';g.fillStyle='#f3ead2';g.font='800 132px "Baloo 2",sans-serif';g.letterSpacing='10px';g.fillText('PENGHUNI LANTAI NOL',960,270);g.font='700 46px "Baloo 2",sans-serif';g.letterSpacing='16px';g.fillStyle='#bfb59b';g.fillText('GENG KEPALA',960,372)}const jt=new T.CanvasTexture(jc);jt.colorSpace=T.SRGBColorSpace;jt.anisotropy=8;const jud=new T.Mesh(new T.PlaneGeometry(32/9,1),new T.MeshBasicMaterial({map:jt,transparent:true,toneMapped:false}));sj.add(jud);
+ const LS=DATA.dialog;setMulut((n,t)=>{for(const d of LS)if(d.siapa===n&&t>=d.mulai&&t<d.mulai+d.mulut.length/FPS){const x=(t-d.mulai)*FPS,i=Math.floor(x);return mix(d.mulut[i]||0,d.mulut[i+1]||0,x-i)}const k=nilai(n,'kunyah',t,0),b=nilai(n,'buka',t,0);return Math.max(b,k*(.1+.13*Math.max(0,S(t*10.5))))});
+ const SHOT=DATA.shot,cari=t=>{let i=SHOT.findIndex(s=>t<s.b-1e-6);return SHOT[i<0?SHOT.length-1:i]};
+ let q={};const posisi=(n,t,ke=0)=>{const f=v=>{if(Array.isArray(v))return v;if(v.gen){const[a,b,o]=v.gen,Q=q[a];if(!Q)return[0,-9,0];const h=AK[a].children[0].userData.tangan[b==='l'?-1:1].h;AK[a].updateMatrixWorld(true);h.getWorldQuaternion(QH);h.getWorldPosition(PH);return V(...o).applyQuaternion(QH).add(PH).toArray()}if(v.att){const[a,b,o]=v.att;if(a==='kantong'){const p=posisi('kantong',t,ke+1);return p.map((x,i)=>x+o[i])}const Q=q[a];if(!Q)return[0,-9,0];const p=titik(Q,Q[b]);return[p.x+o[0],p.y+o[1],p.z+o[2]]}if(v.mulut){const Q=q[v.mulut[0]];if(!Q)return[0,-9,0];return mulutDunia(Q,.4+v.mulut[1])}};
+   return jalurDunia(n,'pos',t,f)};
+ 
+ const QH=new T.Quaternion(),PH=new T.Vector3();const RUANG={merah:'WZE',polos:'WZE',kantong:'WZE',hpO:'WZE',hpA:'Z',struk:'W',piring:'W',tudung:'W',sendok:'W'};let st0='';const taruh=(t,sc,bay)=>{st0=KAM[cari(t).id][0];for(const n in P){const o=P[n],ada=nilai(n,'ada',t,1)&&RUANG[n].includes(st0);if(o.parent!==sc)sc.add(o);let p=posisi(n,t);o.visible=!!ada&&!!p;if(!o.visible)continue;o.position.set(...p);const r=nilai(n,'rot',t,[0,0,0]);o.rotation.set(...r);const gg=nilai(n,'genggam',t,0);if(gg&&q[gg[0]]){posisi(n,t);AK[gg[0]].children[0].userData.tangan[gg[1]==='l'?-1:1].h.getWorldQuaternion(QH);o.quaternion.copy(QH);if(gg[2])o.rotateX(gg[2]);if(gg[3])o.rotateY(gg[3])}
+   if(n==='hpO'&&nilai('hpO','getar',t,0))o.position.x+=.0035*S(t*150),o.rotation.z+=.012*S(t*170);
+   const ik=n==='sendok'&&nilai(n,'ikut',t,0);if(ik&&q[ik.split(':')[0]]){const Q=q[ik.split(':')[0]],h=titik(Q,Q.r);o.lookAt(2*o.position.x-h.x,2*o.position.y-h.y-.03,2*o.position.z-h.z)}
+   if(n==='kantong'){const a=nilai(n,'ayun',t,0),l=nilai(n,'lipat',t,0);o.rotation.z=a;o.rotation.x=a*.4;X.badanKtg.scale.set(1+.15*l,1-.72*l,1+.1*l);X.badanKtg.position.y=.16*(1-.72*l);X.gagang.scale.y=1-.8*l;X.gagang.position.y=.02*l}}
+  const lO=nilai('hpO','layar',t,'mati'),lA=nilai('hpA','layar',t,'mati');P.hpO.layar.material.map=X.layar[lO];P.hpA.layar.material.map=X.layar[lA];X.suapan.visible=!!nilai('sendok','isi',t,0);X.nasi.scale.set(1,.52,1);
+  X.kursiO.position.x=kO0+(bay?nilai('kursiO','x',t,0,true):0)};
+ const F={W:w,H:h,ren,X,cam,shot:cari,pose:(n,f,b)=>pose(n,f/FPS,b)};
+ F.render=(frame,{tanpaGambar}={})=>{frame=Math.max(0,Math.min(JUMLAH-1,Math.floor(frame)));const t=frame/FPS+1e-7,s=cari(t),[st,mm,a,b,a2,b2,o={}]=(KAM[s.id][6]?.potong&&t>=KAM[s.id][6].potong[0])?KAM[s.id][6].potong[1]:KAM[s.id],sc=X[st];F.kini=s;
+  if(s.id==='S50'){const u=frame-7092,k=cl(u/16)*cl((7192-frame)/14);jud.material.opacity=u<0?0:k;jud.visible=u>=0;ren.render(sj,oj);return s}
+  const main=['ojol','asih','lela'].filter(n=>TAMPIL[n].some(([x,y])=>t>=x&&t<y)&&!(st==='E'&&n!=='ojol'));for(const n in AK){AK[n].visible=main.includes(n);if(AK[n].visible&&AK[n].parent!==sc)sc.add(AK[n])}
+  if(st==='J'){const mx=nilai('motor','x',t,0);X.motor.position.x=mx;X.roda.forEach(r=>r.rotation.z=-mx/.24);X.standar.rotation.z=nilai('standar','rot',t,0)}
+  const ambil=bay=>{q={};for(const n of main){q[n]=pose(n,t,bay);if(st==='J')q[n].pos=[X.motor.position.x-.3,0]}};
+  if(st==='W'||st==='Z'){ambil(true);for(const n of main)pasang(AK[n],q[n],o.phi?.[n]!=null?putarBay(q[n],o.phi[n]):undefined);const Q=q;ambil(false);taruh(t,sc,true);siluet(ren,sc);F.bay=Q}
+  ambil(false);for(const n of main)pasang(AK[n],q[n]);taruh(t,sc,false);F.badan=q;
+  /* lingkungan */
+  if(st==='W'){X.uapW(t,1);X.hujanW(t,t<40?1:.16);X.tetesW(t*.8,t<40?1:.35);X.bohlam.material.color.setRGB(2.4,1.95+.05*ns(t*7),1.3)}if(st==='J')X.hujanJ(t);
+  if(st==='E'){const bk=nilai('pintuE','buka',t,0);X.pintuE.forEach((d,i)=>d.position.x=(i?1:-1)*(.36+bk*.72));const g=nilai('tombol','G',t,0);X.tombol.G[0].material.color.setScalar(g>.3?2.2:.72);X.tombol.G[1].position.z=.018-.007*g;const nol=(t>=58&&t<245.8),d=X.disp.material;d.map=t<57.6?X.dG:t<58.2?X.dX:nol?X.d0[t>200?6:Math.min(6,Math.floor((t-58.2)/.22))]:X.dG;const red=t>57.4&&t<62?.72:1;X.lampE[0].color.setRGB(1.6*red,1.7*red,1.62*red);X.lE.intensity=3.2*red;const j=t>55&&t<57?S(t*90)*Math.exp(-(t-55.05)*5)*.006:0;sc.position.y=j;X.lobi.visible=!(t>39.9&&t<247.2)}
+  if(st==='Z'){const bk=nilai('pintuZ','buka',t,1);X.pintuZ.forEach((d,i)=>d.position.z=.05+(i?1:-1)*(.36+bk*.74))}
+  let k=(t-s.a)/(s.b-s.a);if(o.lama||o.mulai!=null)k=(t-s.a-(o.mulai||0))/(o.lama||1);k=ease(k);const p=a2?a.map((v,i)=>mix(v,a2[i],k)):a,l=b2?b.map((v,i)=>mix(v,b2[i],k)):b;
+  for(const n in AK){const h=o.tanpaKepala===n;AK[n].children[0].children.forEach(c=>{c.visible=!h||!!c.userData.lengan})}cam.fov=2*Math.atan(10.125/mm)*180/PI;cam.up.set(0,1,0);cam.position.set(...p);if(o.lensa){const H=P.hpO,[d,gx,gy,ty=0]=o.lensa,c=V(0,ty,0).applyQuaternion(H.quaternion).add(H.position);cam.position.copy(V(gx,gy,d).applyQuaternion(H.quaternion).add(c));cam.up.copy(V(0,1,0).applyQuaternion(H.quaternion)).lerp(V(0,1,0),.35);cam.lookAt(c)}else cam.lookAt(...l);cam.updateProjectionMatrix();if(!tanpaGambar){ren.info.render.frame++;ren.render(sc,cam)};return s};
+ return F}

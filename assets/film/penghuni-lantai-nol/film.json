@@ -1,0 +1,900 @@
+{
+ "fps": 24,
+ "frame": 7200,
+ "shot": [
+  {
+   "id": "S01",
+   "a": 0.0,
+   "b": 4.0,
+   "kamera": "W · 70 mm, detail dari atas",
+   "aksi": "Dua kotak ditaruh berurutan. Stiker merah, lalu polos. Uap mengembun di plastik. Ujung struk menyisakan angka 0 besar.",
+   "bunyi": "Wajan, dua sentuhan kotak, hujan di terpal. Mulai langsung pada gerak."
+  },
+  {
+   "id": "S02",
+   "a": 4.0,
+   "b": 9.0,
+   "kamera": "W · 55 mm, lewat bahu O",
+   "aksi": "Layar ponsel sejajar struk. Tahan alamat tajam. O memiringkan helm seolah angka akan berubah.",
+   "bunyi": "Suara wajan turun saat ia membaca."
+  },
+  {
+   "id": "S03",
+   "a": 9.0,
+   "b": 15.0,
+   "kamera": "W · 45 mm, berdua",
+   "aksi": "L memasukkan dua kotak ke satu kantong. Ia hafal pesanan tanpa perlu melihat struk. O mencari penjelasan di mukanya.",
+   "bunyi": "Gesek plastik mengikuti tarikan gagang."
+  },
+  {
+   "id": "S04",
+   "a": 15.0,
+   "b": 19.0,
+   "kamera": "W · 65 mm, piring",
+   "aksi": "L menggeser tudung biru sedikit hingga pinggir telur terlihat. O hampir menaruh ponsel.",
+   "bunyi": "Piring berderit pendek. Perut O berbunyi kecil."
+  },
+  {
+   "id": "S05",
+   "a": 19.0,
+   "b": 25.0,
+   "kamera": "W · 45 mm, kamera terkunci",
+   "aksi": "O berubah pikiran. Tangan ketuk naik ke helm, tok-tok, siluet sempurna bersamaan. Sapaan sambil mengambil kantong dengan tangan lain. Rekam komposisi ini untuk W terakhir.",
+   "bunyi": "Dua bunyi plastik berongga pada frame 504 dan 512. Jangan ditimpa ucapan."
+  },
+  {
+   "id": "S06",
+   "a": 25.0,
+   "b": 30.0,
+   "kamera": "W · 65 mm, L",
+   "aksi": "L menutup piring. Matanya mengikuti O keluar. Tersenyum hanya di ujung kalimat, lalu melirik nasi yang sudah tak beruap.",
+   "bunyi": "Tudung menyentuh meja, mesin menyala dari luar."
+  },
+  {
+   "id": "S07",
+   "a": 30.0,
+   "b": 35.0,
+   "kamera": "W ke E · 32 mm, geser pendek",
+   "aksi": "Pantulan hijau melintasi genangan. Ikuti roda yang melambat di bawah kanopi bertuliskan SEROJA. Potong saat standar terpasang.",
+   "bunyi": "Mesin turun, standar, atap seng. Hindari kendaraan diam meluncur."
+  },
+  {
+   "id": "S08",
+   "a": 35.0,
+   "b": 40.0,
+   "kamera": "E · 32 mm, dari dalam lift",
+   "aksi": "Pintu membuka ke lobi G. O melangkah masuk, menaruh kantong pada pergelangan sisi berlawanan dari tangan ketuk. Berat isi membuat bahu miring.",
+   "bunyi": "Motor pintu, sol basah. Hujan berkurang saat pintu menutup."
+  },
+  {
+   "id": "S09",
+   "a": 40.0,
+   "b": 45.0,
+   "kamera": "E · 70 mm, panel",
+   "aksi": "Ikuti pandangan dari tombol 3, 2, 1 ke G. O mencari satu tombol lagi di bawah G. Hanya sekrup.",
+   "bunyi": "Dengung lift. Jangan beri efek kejutan."
+  },
+  {
+   "id": "S10",
+   "a": 45.0,
+   "b": 50.0,
+   "kamera": "E · 65 mm, layar O",
+   "aksi": "Catatan pengantar memenuhi layar selama tiga detik. O menyimpan ponsel dan meraih G.",
+   "bunyi": "Resleting, kontak pertama tombol."
+  },
+  {
+   "id": "S11",
+   "a": 50.0,
+   "b": 57.0,
+   "kamera": "E · 50 mm, samping",
+   "aksi": "Ia terus menekan G. Bunyi pertama terasa normal. Ia nyaris melepas, urung. Setelah bunyi kedua, lantai bergerak sedikit di bawah sol. Kantong berayun terlambat.",
+   "bunyi": "Bel singkat pada detik 51 dan 55. Gerak mekanis turun sesudah bel kedua."
+  },
+  {
+   "id": "S12",
+   "a": 57.0,
+   "b": 62.0,
+   "kamera": "E · 65 mm, indikator",
+   "aksi": "G padam, garis indikator merangkai 0. Dalam pantulan buram O mendongak. Cahaya panel menyapu garis putih helm.",
+   "bunyi": "Kipas berhenti. Sisakan bunyi napas dan kertas."
+  },
+  {
+   "id": "S13",
+   "a": 62.0,
+   "b": 68.0,
+   "kamera": "E ke Z · 28 mm, sumbu pintu",
+   "aksi": "Pintu membuka ke koridor pendek. Di ujungnya ada satu pintu 0, satu perempuan, dua kursi. A tampak lega melihat makanan.",
+   "bunyi": "Dari unit terdengar logam kecil dan dengung lampu."
+  },
+  {
+   "id": "S14",
+   "a": 68.0,
+   "b": 74.0,
+   "kamera": "Z · 40 mm, ikuti dua langkah",
+   "aksi": "O mendekat. A mundur memberi jalan sambil mengarahkan pandangan ke ujung meja. Rantang bergoyang sesuai gerak tangan.",
+   "bunyi": "Singkat, sopan, seolah penghuni menunggu terlalu lama."
+  },
+  {
+   "id": "S15",
+   "a": 74.0,
+   "b": 80.0,
+   "kamera": "Z · 35 mm, master tetap",
+   "aksi": "O sendiri meletakkan kantong, membuka, mengeluarkan kedua kotak. A tetap memegang rantang. Tunjukkan dua proyeksi yang masih tepat. Kursi kiri kosong.",
+   "bunyi": "Kertas dan plastik, tidak ada musik. Tetapkan geografi."
+  },
+  {
+   "id": "S16",
+   "a": 80.0,
+   "b": 86.0,
+   "kamera": "Z · 60 mm, tangan dan meja",
+   "aksi": "O menggeser kotak merah ke sisi A. A menahan kotak polos dari sisi lain dengan tangan bebas, mengembalikannya ke arah O.",
+   "bunyi": "Kotak meluncur lalu berhenti. Suara O datang dari atas frame."
+  },
+  {
+   "id": "S17",
+   "a": 86.0,
+   "b": 91.0,
+   "kamera": "Z · 50 mm, wajah O dan lorong",
+   "aksi": "O menengok ke dalam, mencari orang lain. Ia menyelesaikan order di ponsel. Status Terkirim terbaca. Ponsel disimpan.",
+   "bunyi": "Klik lunak, kain jaket. A memperhatikan perutnya."
+  },
+  {
+   "id": "S18",
+   "a": 91.0,
+   "b": 98.0,
+   "kamera": "Z · 50 mm, A tiga perempat",
+   "aksi": "Satu pengambilan panjang. A menawarkan kotak polos. Jeda pertama, tangan mendorong kotak. Jeda kedua, lirikan ke tembok. Ia sungguh ingin Bang pergi membawa makanan.",
+   "bunyi": "Slot untuk suara-as.mp3 utuh mulai 91,40 detik. Jangan potong jedanya jika memakai berkas asli."
+  },
+  {
+   "id": "S19",
+   "a": 98.0,
+   "b": 103.0,
+   "kamera": "Z · 50 mm, kembali ke O",
+   "aksi": "O menolak halus. Di belakangnya bayangan menunduk padahal kepala O masih menatap A. Beri penonton kesempatan melihat lebih dahulu.",
+   "bunyi": "Latar nyaris tetap. Satu tetes dari ujung jaket."
+  },
+  {
+   "id": "S20",
+   "a": 103.0,
+   "b": 112.0,
+   "kamera": "Z · 32 mm, master terkunci",
+   "aksi": "Siluet menarik proyeksi kursi sedikit dan duduk, tangan menuju kotak. O berdiri. Siluet kursi kembali sejajar kursi asli saat duduk. Kursi fisik kosong dan tak bergerak. Tahan bukti minimal tiga detik.",
+   "bunyi": "Tidak ada gesekan kursi. O berhenti di tengah tarikan napas."
+  },
+  {
+   "id": "S21",
+   "a": 112.0,
+   "b": 119.0,
+   "kamera": "Z · 55 mm, dua bidang",
+   "aksi": "O mengecek belakang kursi, lalu helmnya sendiri dengan tatapan. A melihat O, bukan dinding. Tangan siluet sudah bersandar di meja.",
+   "bunyi": "Beri jeda antara pertanyaan dan jawaban."
+  },
+  {
+   "id": "S22",
+   "a": 119.0,
+   "b": 125.0,
+   "kamera": "Z · 45 mm, profil O",
+   "aksi": "O mengangkat tangan ketuk sampai setinggi dada. Tangan bayangan tidak ikut. Ia menurunkannya lagi tanpa menyentuh meja.",
+   "bunyi": "Gesek lengan. O kehilangan nada layanan pelanggan."
+  },
+  {
+   "id": "S23",
+   "a": 125.0,
+   "b": 131.0,
+   "kamera": "Z · 65 mm, sol lalu pinggang",
+   "aksi": "O bergerak ke kiri. Sepatu dekat kursi tetap di ubin yang sama. Badan mengayun balik. Tangan menahan ujung meja, kotak bergeser dua sentimeter.",
+   "bunyi": "Sol karet menjerit sesaat. Benturan tumpul pendek."
+  },
+  {
+   "id": "S24",
+   "a": 131.0,
+   "b": 137.0,
+   "kamera": "Z · 50 mm, A",
+   "aksi": "A hampir maju, tetapi rantang tertarik ke belakang. Bayangan gagang naik lebih dulu. A cepat mengalihkan perhatian O ke tumitnya.",
+   "bunyi": "Satu gemerincing sesudah tangan asli tersentak."
+  },
+  {
+   "id": "S25",
+   "a": 137.0,
+   "b": 143.0,
+   "kamera": "Z · 45 mm, sisi meja",
+   "aksi": "O merilekskan kaki. A mengangguk pada kursi. O melirik kotak polos yang masih utuh. Bayangan menunggu tanpa ekspresi.",
+   "bunyi": "Tekanan suara O turun. Biarkan rasa malu terdengar."
+  },
+  {
+   "id": "S26",
+   "a": 143.0,
+   "b": 150.0,
+   "kamera": "Z · 60 mm, A beserta ponselnya",
+   "aksi": "A memandang ponsel persik. Tangan bebas di sampingnya tegang. Ia berusaha menjawab jujur. Bentuk kerudung bayangannya bergerak menghadap layar terlebih dulu.",
+   "bunyi": "Gesek kain. Listrik lampu stabil."
+  },
+  {
+   "id": "S27",
+   "a": 150.0,
+   "b": 156.0,
+   "kamera": "Z · 45 mm, jelas tangan dan dinding",
+   "aksi": "Siluet tangan bebas A menekan layar. Tangan asli baru menyusul 10 frame kemudian. Layar asli bangun saat tersentuh. O mengikuti peristiwa itu dengan mata.",
+   "bunyi": "Satu klik dari ponsel asli. Jangan timbul order tambahan."
+  },
+  {
+   "id": "S28",
+   "a": 156.0,
+   "b": 162.0,
+   "kamera": "Z · 55 mm, dekat O",
+   "aksi": "Ia paham. Ia berhenti menarik kaki. A berbicara cepat dari sisi kanan dan O menoleh.",
+   "bunyi": "Pergeseran napas. Arahan pertama A nyaris saling susul dengan pertanyaan O."
+  },
+  {
+   "id": "S29",
+   "a": 162.0,
+   "b": 169.0,
+   "kamera": "Z · 45 mm, setinggi meja",
+   "aksi": "A menunjukkan posisi dua tangan bayangan O dengan tatapan. Tangan A sendiri tetap hanya satu yang bebas. O belum duduk, kedua tangannya masih terpisah.",
+   "bunyi": "Setiap frasa seperti sedang menuntun parkir."
+  },
+  {
+   "id": "S30",
+   "a": 169.0,
+   "b": 176.0,
+   "kamera": "Z · 55 mm, pindah fokus sekali",
+   "aksi": "Dari tangan hitam yang menunggu ke arah wajah A. O memahami bahwa ini perlombaan. A mengukur jarak ke bayangannya sendiri.",
+   "bunyi": "Ruang di antara dua kalimat cukup untuk melihat lawan bicara."
+  },
+  {
+   "id": "S31",
+   "a": 176.0,
+   "b": 184.0,
+   "kamera": "Z · 50 mm, profil A dan dinding terkunci",
+   "aksi": "A mulai menjawab. Siluet tangan kosong A menutup mulut sendiri. Sepuluh frame kemudian tangan aslinya menutup mulutnya. Ia berusaha bicara sebentar di balik telapak. Mata tetap pada O. Rantang tidak pindah tangan.",
+   "bunyi": "Ucapan terputus tepat saat telapak nyata menyentuh mulut. Sedikit napas tertahan, lalu diam."
+  },
+  {
+   "id": "S32",
+   "a": 184.0,
+   "b": 190.0,
+   "kamera": "Z · 65 mm, O",
+   "aksi": "O menatap tangan A. Di latar A perlahan dilepas. O melirik sisi helmnya, nyaris melakukan kebiasaan itu, membatalkannya sebelum ada kontak.",
+   "bunyi": "Satu gesekan ujung lengan. Tanpa ketukan."
+  },
+  {
+   "id": "S33",
+   "a": 190.0,
+   "b": 196.0,
+   "kamera": "Z · 55 mm, berdua",
+   "aksi": "O merendahkan suara. A menggeleng sangat kecil, ia tak berani memberi aba-aba lantang. Ia memperingatkan lewat mata dan satu kalimat.",
+   "bunyi": "Lepaskan napas sebelum kata terakhir. Dengung turun sedikit."
+  },
+  {
+   "id": "S34",
+   "a": 196.0,
+   "b": 203.0,
+   "kamera": "Z · 35 mm, master",
+   "aksi": "O menarik napas dan menurunkan panggul ke kursi dari samping. Sepatu tumpuan tidak berpindah ubin. Siluet sudah ada di posisi akhir. O menyesuaikan jarak ke meja.",
+   "bunyi": "Sekarang baru terdengar kayu menahan berat. Kontak fisik jelas."
+  },
+  {
+   "id": "S35",
+   "a": 203.0,
+   "b": 209.0,
+   "kamera": "Z · 55 mm, tangan",
+   "aksi": "Tangan nonketuk diletakkan mengikuti siluet. Tangan ketuk masih melayang. O mengamati A. A mengunci mata ke tangan itu.",
+   "bunyi": "Satu telapak menyentuh laminasi, lengan jaket berdesir."
+  },
+  {
+   "id": "S36",
+   "a": 209.0,
+   "b": 214.0,
+   "kamera": "Z · 60 mm, wajah O",
+   "aksi": "Dalam hati ia mengulang ritme kebiasaannya. Matanya mengukur jarak ke helm. Kerongkongan menelan. Tidak ada gerak mengetuk atau dialog.",
+   "bunyi": "Napas keluar, terputus sebelum tangan turun."
+  },
+  {
+   "id": "S37",
+   "a": 214.0,
+   "b": 220.0,
+   "kamera": "Z · 45 mm, profil terkunci",
+   "aksi": "Kedua tangan dan kedua bentuk helm harus jelas. Tangan terakhir mendarat di frame 5268. Tahan posisi yang sama persis 12 frame, dari 5268 sampai 5279 inklusif. Jangan potong.",
+   "bunyi": "Bunyi telapak halus. Tahan ruang untuk dua ketukan."
+  },
+  {
+   "id": "S38",
+   "a": 220.0,
+   "b": 226.0,
+   "kamera": "Z · 45 mm, sambungan mulus tanpa cut",
+   "aksi": "Bentuk hitam memulai gerak lebih dulu. Tangan asli menyusul. Keduanya mengetuk sisi helm masing-masing dua kali. Tahan kamera sesudahnya. Tidak ada efek yang membocorkan selisih.",
+   "bunyi": "Hanya dua ketukan fisik di frame 5290 dan 5298. Pakai warna suara ketukan W."
+  },
+  {
+   "id": "S39",
+   "a": 226.0,
+   "b": 232.0,
+   "kamera": "Z · 35 mm, lebar",
+   "aksi": "O menguji sepatu. Bisa diangkat. Ia berdiri, lutut masih goyah. Siluet kini tampak normal lagi. Ia sendiri terkejut karena berhasil.",
+   "bunyi": "Sol lepas, kursi tersenggol, satu helaan lega."
+  },
+  {
+   "id": "S40",
+   "a": 232.0,
+   "b": 238.0,
+   "kamera": "Z · 55 mm, lewat bahu O",
+   "aksi": "Ia mencari konfirmasi dari A. A memandang tangannya, lalu wajahnya. Ia tidak sanggup bilang berhasil. Bungkusan polos masih ada di depan kursi kosong.",
+   "bunyi": "Rantang menyentuh pinggir kursi satu kali."
+  },
+  {
+   "id": "S41",
+   "a": 238.0,
+   "b": 244.0,
+   "kamera": "Z ke E · 32 mm, mundur singkat",
+   "aksi": "O mundur lalu berbalik melewati kusen. A tetap di unit bersama dua kotak. Pintu lift mulai menutup, pandangan terakhir A tertuju ke dinding di samping O.",
+   "bunyi": "Derit sol, langkah menambah cepat, motor pintu memotong suara ruangan."
+  },
+  {
+   "id": "S42",
+   "a": 244.0,
+   "b": 250.0,
+   "kamera": "E · 50 mm, pintu dan indikator",
+   "aksi": "Tombol G disentuh sekali. Angka 0 kembali ke G. Kipas menyala. Pintu membuka ke lobi basah. O keluar. Jangan buat sosok dalam pantulan.",
+   "bunyi": "Satu bel normal. Sambungkan deru kipas ke kipas warung."
+  },
+  {
+   "id": "S43",
+   "a": 250.0,
+   "b": 256.0,
+   "kamera": "W · 32 mm, sudut awal",
+   "aksi": "Lampu dan komposisi akrab. O masuk dari sisi kiri, menggoyang air dari satu lengan. L melihat kedua tangannya kosong lalu membuka tudung piring.",
+   "bunyi": "Terpal menetes jarang. Rasa aman sungguh kembali."
+  },
+  {
+   "id": "S44",
+   "a": 256.0,
+   "b": 262.0,
+   "kamera": "W · 50 mm, L dan piring",
+   "aksi": "L merapikan telur di piring dengan sendok. O duduk tanpa ditawari lagi. L meletakkan sendok di sisi tangan nonketuk O.",
+   "bunyi": "Sendok menyentuh pinggir enamel. Suara L hangat."
+  },
+  {
+   "id": "S45",
+   "a": 262.0,
+   "b": 268.0,
+   "kamera": "W · 45 mm, wajah O",
+   "aksi": "Ia mencium aroma nasi dengan lega. Ponsel yang baru diletakkannya di meja bergetar. Secara naluriah matanya turun, badan hendak bangkit.",
+   "bunyi": "Getar pendek di meja, tanpa nada aplikasi."
+  },
+  {
+   "id": "S46",
+   "a": 268.0,
+   "b": 274.0,
+   "kamera": "W · 55 mm, meja",
+   "aksi": "Layar Pesanan baru. Tangan ketuk O menelungkupkan ponsel dengan pelan. L melunak. Di luar fokus, bagian atas helm tetap diam.",
+   "bunyi": "Dua getar teredam. Tahan sebentar sebelum L menggoda."
+  },
+  {
+   "id": "S47",
+   "a": 274.0,
+   "b": 280.0,
+   "kamera": "W · 45 mm, komposisi awal terkunci",
+   "aksi": "O memandang tangan yang baru bergerak. Senyumnya hilang. Matanya mencari sakelar di samping L. Mulut ingin berbisik tanpa menggerakkan badan.",
+   "bunyi": "Arah dengung lampu menjadi jelas. Pertahankan bunyi jalan yang wajar."
+  },
+  {
+   "id": "S48",
+   "a": 280.0,
+   "b": 287.0,
+   "kamera": "W · 45 mm, teruskan tanpa cut",
+   "aksi": "O mencoba meminta bantuan. Siluet helm masih diam, tangan hitam naik lebih dahulu dan menutup mulut siluet. Tubuh O menyusul setengah detik kemudian. L berhenti melipat lap. Badan dan siluet sama-sama terlihat dalam bingkai.",
+   "bunyi": "Potong fonem sesuai kontak fisik. Jangan tambahkan suara makhluk."
+  },
+  {
+   "id": "S49",
+   "a": 287.0,
+   "b": 295.0,
+   "kamera": "W · 55 mm, dua wajah dan piring",
+   "aksi": "Tangan ketuk turun sendiri. Tangan lain mengangkat satu suapan. O makan sambil terus menatap L minta tolong. L perlahan mengulurkan tangan ke luar frame ke arah sakelar. Sendok turun lagi. Jangan tampilkan hasil sakelar.",
+   "bunyi": "L memanggil sekali, nyaris tanpa suara. Sendok kedua mulai mengeruk. Potong ke hitam di tengah gesekan."
+  },
+  {
+   "id": "S50",
+   "a": 295.0,
+   "b": 300.0,
+   "kamera": "Hitam · kartu akhir",
+   "aksi": "Hitam polos setengah detik, lalu PENGHUNI LANTAI NOL dengan GENG KEPALA kecil di bawah. Huruf gading, latar hitam. Padamkan teks sebelum frame terakhir. Tanpa epilog.",
+   "bunyi": "Ujung gesekan bertahan 0,25 detik di hitam. Setelah itu senyap hingga selesai."
+  }
+ ],
+ "dialog": [
+  {
+   "id": "D01",
+   "shot": "S02",
+   "a": 4.6,
+   "b": 7.65,
+   "siapa": "ojol",
+   "teks": "Mpok, ini... lantai nol?",
+   "arahan": "Baca dulu, baru minta kepastian. Angka itu terasa salah ketik.",
+   "gaya": "reading an odd address, puzzled, then checking",
+   "ucap": "Empok... ini, lantai nol?",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D02",
+   "shot": "S03",
+   "a": 9.15,
+   "b": 10.5,
+   "siapa": "lela",
+   "teks": "He-eh. Bu Asih.",
+   "arahan": "Hafal tanpa lihat layar. Sambil bekerja.",
+   "gaya": "busy, familiar, offhand",
+   "ucap": "He-eh, Bu Asih.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D03",
+   "shot": "S03",
+   "a": 10.75,
+   "b": 12.4,
+   "siapa": "ojol",
+   "teks": "Sering mesen di sini?",
+   "arahan": "Santai, masih melipat struk.",
+   "gaya": "casual curious",
+   "ucap": "Sering mesen di sini?",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D04",
+   "shot": "S03",
+   "a": 12.5,
+   "b": 14.9,
+   "siapa": "lela",
+   "teks": "Tiap malem. Dua. Pas mau tutup.",
+   "arahan": "Cepat. Tekan “dua” sambil merapatkan kotak.",
+   "gaya": "quick, matter of fact, busy",
+   "ucap": "Tiap malem. Dua. Pas mau tutup.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D05",
+   "shot": "S04",
+   "a": 15.4,
+   "b": 18.15,
+   "siapa": "lela",
+   "teks": "Nih, punya lu. Makan sini dulu.",
+   "arahan": "Lembut di “dulu”. Tatapan pindah ke kursi.",
+   "gaya": "warm, motherly, soft at the end",
+   "ucap": "Nih, punya lu. Makan sini dulu.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D06",
+   "shot": "S05",
+   "a": 21.75,
+   "b": 23.4,
+   "siapa": "ojol",
+   "teks": "Satu lagi, Mpok.",
+   "arahan": "Senyum bersalah, sudah setengah membelakangi.",
+   "gaya": "friendly guilty smile, already leaving",
+   "ucap": "Satu lagi, Mpok.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D07",
+   "shot": "S06",
+   "a": 25.15,
+   "b": 28.6,
+   "siapa": "lela",
+   "teks": "Dari magrib, satu lagi, satu lagi.",
+   "arahan": "Tirukan ritmenya sekali, ujungnya lelah. Jangan jadi punchline keras.",
+   "gaya": "teasing a little, then tired and fond",
+   "ucap": "Dari magrib, satu lagi, satu lagi.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D08",
+   "shot": "S09",
+   "a": 40.95,
+   "b": 43.1,
+   "siapa": "ojol",
+   "teks": "G... satu...",
+   "arahan": "Menghitung pelan untuk diri sendiri. G dibaca “ge”.",
+   "gaya": "counting quietly to himself, puzzled",
+   "ucap": "Gé... satu.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D09",
+   "shot": "S14",
+   "a": 68.15,
+   "b": 70.5,
+   "siapa": "ojol",
+   "teks": "Permisi. Bu Asih, ya?",
+   "arahan": "Nada layanan yang biasa. Sedikit terengah habis jalan.",
+   "gaya": "polite delivery rider, slightly out of breath",
+   "ucap": "Permisi. Bu Asih, ya?",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D10",
+   "shot": "S14",
+   "a": 70.85,
+   "b": 73.1,
+   "siapa": "asih",
+   "teks": "Iya, Bang. Sini, di meja aja.",
+   "arahan": "Ada senyum halus. Seperti menyambut langganan warung.",
+   "gaya": "warm, soft smile, welcoming",
+   "ucap": "Iya, Bang. Sini, di meja aja.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D11",
+   "shot": "S16",
+   "a": 80.25,
+   "b": 82.2,
+   "siapa": "ojol",
+   "teks": "Yang pedes buat Ibu, kan?",
+   "arahan": "Pastikan pesanan. Pandangan di stiker.",
+   "gaya": "polite, checking the order",
+   "ucap": "Yang pedes buat Ibu, kan?",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D12",
+   "shot": "S16",
+   "a": 82.5,
+   "b": 84.8,
+   "siapa": "asih",
+   "teks": "Iya. Yang ini buat Abang.",
+   "arahan": "“Ini” jatuh saat kotak polos berhenti.",
+   "gaya": "warm, gentle",
+   "ucap": "Iya. Yang ini buat Abang.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D13",
+   "shot": "S17",
+   "a": 86.2,
+   "b": 89.5,
+   "siapa": "ojol",
+   "teks": "Lho, saya? Kirain ada yang lain.",
+   "arahan": "Lega sekaligus sungkan. Ada tawa kecil dalam napas, jangan ketawa lepas.",
+   "gaya": "relieved, awkward, polite small laugh in the breath",
+   "ucap": "Lho, saya? Kirain ada yang lain.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D14",
+   "shot": "S18",
+   "a": 91.4,
+   "b": 97.52,
+   "siapa": "asih",
+   "teks": "Ini, bawa aja. Buat kamu, gratis. Jangan lupa makan, ya.",
+   "arahan": "Prioritaskan klip sumber A bila cocok setelah didengar. Tiga frasa, dua sela. Awal tulus, akhirnya seperti pesan singkat orang rumah.",
+   "gaya": "warm and sincere",
+   "ucap": "Ini, bawa aja. Buat kamu, gratis. Jangan lupa makan, ya.",
+   "asal": "suara-as.mp3"
+  },
+  {
+   "id": "D15",
+   "shot": "S19",
+   "a": 98.3,
+   "b": 101.85,
+   "siapa": "ojol",
+   "teks": "Waduh, makasih, Bu. Saya udah ada, kok.",
+   "arahan": "Menyisakan senyum sosial. Belum melihat dinding.",
+   "gaya": "polite, declining softly, social smile",
+   "ucap": "Waduh, makasih, Bu. Saya udah ada, kok.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D16",
+   "shot": "S21",
+   "a": 112.3,
+   "b": 114.95,
+   "siapa": "ojol",
+   "teks": "Bu... saya masih berdiri, kan?",
+   "arahan": "Nyaris malu harus bertanya. Suara mengecil di “kan”.",
+   "gaya": "almost embarrassed to ask, fear creeping in, voice getting small",
+   "ucap": "Bu... saya masih berdiri, kan?",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D17",
+   "shot": "S21",
+   "a": 116.05,
+   "b": 118.2,
+   "siapa": "asih",
+   "teks": "Iya. Abangnya masih.",
+   "arahan": "“Abangnya” jadi pusat makna. Jangan beri suara seram.",
+   "gaya": "calm, careful, gentle, serious",
+   "ucap": "Iya. Abangnya masih.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D18",
+   "shot": "S22",
+   "a": 120.55,
+   "b": 123.4,
+   "siapa": "ojol",
+   "teks": "Terus yang duduk itu...",
+   "arahan": "Tidak sanggup menyelesaikan. Mundur setengah langkah.",
+   "gaya": "scared, hushed, trailing off",
+   "ucap": "Terus yang duduk itu...",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D19",
+   "shot": "S24",
+   "a": 131.2,
+   "b": 133.95,
+   "siapa": "asih",
+   "teks": "Jangan ditarik, Bang. Nanti sakit.",
+   "arahan": "Cepat menahan, lalu melunak. Ia tahu persis rasanya.",
+   "gaya": "quick warning, then soft",
+   "ucap": "Jangan ditarik, Bang. Nanti sakit.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D20",
+   "shot": "S24",
+   "a": 134.5,
+   "b": 136.3,
+   "siapa": "ojol",
+   "teks": "Kok Ibu tahu?",
+   "arahan": "Rasa takut berganti curiga, tetap sopan.",
+   "gaya": "scared, suspicious but polite",
+   "ucap": "Loh, kok Ibu tahu?",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D21",
+   "shot": "S25",
+   "a": 137.25,
+   "b": 140.9,
+   "siapa": "ojol",
+   "teks": "Tiap malem Ibu pesen dua... buat begini?",
+   "arahan": "Tahan sesaat sebelum menuduh. Tekan “Ibu”.",
+   "gaya": "hurt, hesitating, quietly accusing",
+   "ucap": "Tiap malem Ibu pesen dua... buat begini?",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D22",
+   "shot": "S26",
+   "a": 143.35,
+   "b": 145.2,
+   "siapa": "asih",
+   "teks": "Saya cuma mau ngasih makan.",
+   "arahan": "Terluka. Ucapkan sederhana tanpa tangis.",
+   "gaya": "hurt, simple, quiet, no crying",
+   "ucap": "Saya cuma mau ngasih makan.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D23",
+   "shot": "S26",
+   "a": 146.3,
+   "b": 149.15,
+   "siapa": "asih",
+   "teks": "Yang pencet pesen, tuh...",
+   "arahan": "Kata terakhir hampir tak keluar. Arahkan mata ke dinding.",
+   "gaya": "hushed, afraid, trailing off",
+   "ucap": "Yang pencet pesen, tuh...",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D24",
+   "shot": "S28",
+   "a": 156.1,
+   "b": 158.05,
+   "siapa": "ojol",
+   "teks": "Bu, saya mau pulang.",
+   "arahan": "Seperti minta tolong ke orang terdekat. Nada turun.",
+   "gaya": "quiet, scared, pleading, low",
+   "ucap": "Bu, saya mau pulang.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D25",
+   "shot": "S28",
+   "a": 158.4,
+   "b": 161.65,
+   "siapa": "asih",
+   "teks": "Duduk. Samain persis kayak dia.",
+   "arahan": "Instruksi praktis. Tidak perlu berbisik.",
+   "gaya": "practical, quick, clear instruction",
+   "ucap": "Duduk. Samain persis kayak dia.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D26",
+   "shot": "S29",
+   "a": 162.3,
+   "b": 165.45,
+   "siapa": "asih",
+   "teks": "Tangannya juga. Taruh di meja.",
+   "arahan": "Pisahkan dua langkah supaya bisa diikuti.",
+   "gaya": "practical, calm, step by step",
+   "ucap": "Tangannya juga. Taruh di meja.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D27",
+   "shot": "S29",
+   "a": 165.9,
+   "b": 168.75,
+   "siapa": "asih",
+   "teks": "Pas udah sama, diem sebentar.",
+   "arahan": "Ingatkan untuk menunggu. Tekan “sebentar”.",
+   "gaya": "careful, slow, serious",
+   "ucap": "Pas udah sama, diem sebentar.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D28",
+   "shot": "S30",
+   "a": 169.2,
+   "b": 172.4,
+   "siapa": "asih",
+   "teks": "Habis itu, Abang harus gerak duluan.",
+   "arahan": "Percepat bagian tengah, berat di “duluan”.",
+   "gaya": "quick then heavy, serious",
+   "ucap": "Habis itu, Abang harus gerak duluan.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D29",
+   "shot": "S30",
+   "a": 173.15,
+   "b": 175.2,
+   "siapa": "ojol",
+   "teks": "Kalau dia duluan?",
+   "arahan": "Mata tetap pada tangan di dinding.",
+   "gaya": "tense, quiet, fast",
+   "ucap": "Kalau dia duluan?",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D30",
+   "shot": "S31",
+   "a": 176.4,
+   "b": 179.0,
+   "siapa": "asih",
+   "teks": "Ya, kayak saya. Saya mau ngomong aja—",
+   "arahan": "Jauhkan nada melodrama. Ujung kalimat tertutup telapak, potong audio di kontak.",
+   "gaya": "resigned, sad, plain",
+   "ucap": "Ya, kayak saya. Saya mau ngomong aja, susah.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D31",
+   "shot": "S33",
+   "a": 190.25,
+   "b": 192.9,
+   "siapa": "ojol",
+   "teks": "Dia tahu nggak saya mau ngapain?",
+   "arahan": "Cepat dan dekat, berharap ada celah.",
+   "gaya": "whispering fast, hopeful, tense",
+   "ucap": "Dia tahu nggak saya mau ngapain?",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D32",
+   "shot": "S33",
+   "a": 193.3,
+   "b": 195.9,
+   "siapa": "asih",
+   "teks": "Dia kan tiap hari ikut Abang.",
+   "arahan": "Mencoba membuatnya sadar. Tekan “tiap hari”.",
+   "gaya": "quiet, serious, warning",
+   "ucap": "Dia kan tiap hari ikut Abang.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D33",
+   "shot": "S39",
+   "a": 228.65,
+   "b": 230.35,
+   "siapa": "ojol",
+   "teks": "Bisa, Bu...",
+   "arahan": "Udara keluar dulu. Ia nyaris tertawa lega.",
+   "gaya": "breathless relief, almost laughing",
+   "ucap": "Bisa, Bu. Bisa.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D34",
+   "shot": "S40",
+   "a": 232.5,
+   "b": 234.15,
+   "siapa": "ojol",
+   "teks": "Saya duluan, kan?",
+   "arahan": "Minta kepastian. A tidak menjawab.",
+   "gaya": "anxious, asking for confirmation",
+   "ucap": "Saya duluan, kan?",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D35",
+   "shot": "S43",
+   "a": 251.3,
+   "b": 253.4,
+   "siapa": "lela",
+   "teks": "Tumben balik beneran.",
+   "arahan": "Menggoda ringan, sama hangatnya dengan awal.",
+   "gaya": "light teasing, warm",
+   "ucap": "Tumben, balik beneran.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D36",
+   "shot": "S44",
+   "a": 256.25,
+   "b": 258.0,
+   "siapa": "ojol",
+   "teks": "Masih ada, Mpok?",
+   "arahan": "Lelah, ingin hal biasa terjadi.",
+   "gaya": "tired, wanting normal things, soft",
+   "ucap": "Masih ada, Mpok?",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D37",
+   "shot": "S44",
+   "a": 258.3,
+   "b": 261.5,
+   "siapa": "lela",
+   "teks": "Ada. Telornya udah kayak sendal.",
+   "arahan": "Kering, sambil menyodok tepi telur. Sisakan jeda reaksi.",
+   "gaya": "dry deadpan humor, warm",
+   "ucap": "Ada. Telornya udah kayak sendal.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D38",
+   "shot": "S45",
+   "a": 265.35,
+   "b": 266.9,
+   "siapa": "lela",
+   "teks": "Satu lagi?",
+   "arahan": "Goda dengan pola nada yang ia tiru tadi.",
+   "gaya": "light teasing question",
+   "ucap": "Satu lagi?",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D39",
+   "shot": "S46",
+   "a": 270.55,
+   "b": 272.9,
+   "siapa": "lela",
+   "teks": "Nah. Gitu, dong.",
+   "arahan": "Puas melihat ponsel dibalik. Tidak melihat yang dilakukan tangan sebelumnya.",
+   "gaya": "satisfied, warm, soft",
+   "ucap": "Nah. Gitu, dong.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D40",
+   "shot": "S48",
+   "a": 280.1,
+   "b": 282.5,
+   "siapa": "ojol",
+   "teks": "Mpok, tolong matiin lam—",
+   "arahan": "Cepat ke “tolong”, tersangkut di “lam”. Putus pada kontak, jangan ucapkan “pu”.",
+   "gaya": "scared, urgent, quiet, pleading for help",
+   "ucap": "Mpok, tolong matiin lampunya.",
+   "asal": "VoxCPM2"
+  },
+  {
+   "id": "D41",
+   "shot": "S49",
+   "a": 290.0,
+   "b": 291.0,
+   "siapa": "lela",
+   "teks": "Bang?",
+   "arahan": "Panggilan kecil, sangat dekat. Untuk pertama kali Mpok benar-benar takut.",
+   "gaya": "very quiet, close, truly afraid",
+   "ucap": "Bang? Kenapa, Bang?",
+   "asal": "VoxCPM2"
+  }
+ ]
+}
