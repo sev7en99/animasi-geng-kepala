@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // GENG KEPALA: sumber tunggal desain karakter. Ubah di sini, semua video ikut berubah.
 import * as T from 'three';
 const V=(x,y,z)=>new T.Vector3(x,y,z),S=Math.sin,Co=Math.cos,PI=Math.PI,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),mix=(a,b,k)=>a+(b-a)*k,ss=(a,b,x)=>{const k=cl((x-a)/(b-a));return k*k*(3-2*k)};

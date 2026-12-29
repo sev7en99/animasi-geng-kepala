@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // OYEN EMPAT KAKI: kepala, belang, kalung dan lonceng yang sama dengan galeri, badan kucing yang bisa jalan, lari, duduk.
 import {T,V,cl,mix,S,PI,ease,add,grp,ball,ns} from './mesin.js';import {BIKIN,hose,vinyl,vv,ss} from './karakter.js';
 const Co=Math.cos,O=new T.Color(0xff9a3c),B=new T.Color(0xd9641a),K=new T.Color(0xfff3df);

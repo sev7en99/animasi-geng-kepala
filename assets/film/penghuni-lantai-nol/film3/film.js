@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // FILM: render(frame) mutlak. Urutan: pose bayangan -> siluet -> pose badan -> gambar.
 import {T,V,S,PI,cl,mix,ease,ns,nilai,jalurDunia,mulutDunia,pose,pasang,titik,putarBay,siluet,lapis,setMulut,FPS} from './mesin.js';
 import {bangun} from './set.js';import {KAM,TAMPIL} from './adegan.js';import {BIKIN} from './karakter.js';import DATA from './data.js';

@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // NOIR: mesin bersama seri sejarah kelam. Hitam-putih pekat, cuma satu benda yang merah.
 import {T,V,cl,mix,S,PI,ease,ns,tex,add,grp,ball,cyl,rbox} from './mesin.js';import {BIKIN} from './karakter.js';import {rig} from './rangka.js';import {Aktor,POSE} from './lakon.js';
 const C=Math.cos;

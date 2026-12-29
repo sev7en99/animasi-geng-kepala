@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // PEMERAN: dua Pak Satpam (rig terpisah) dan Oyen. Noda B menempel di permukaan yang bergerak.
 import {T,V,tex,S,PI} from './mesin.js';import {BIKIN} from './karakter.js';import {rig} from './rangka.js';import {kucing} from './kucing.js';
 const cap=(n,f)=>tex(256,256,c=>{c.clearRect(0,0,256,256);c.filter='blur(2px)';f(c)}),NODA=()=>({

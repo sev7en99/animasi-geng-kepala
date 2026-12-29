@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // CONTOH STUDIO: 1 set, 3 sudut kamera, gestur nempel ke kata. Salin berkas ini untuk film baru.
 import {benda} from './benda.js';
 export const warna=false; // true = berwarna, false = noir (cuma MERAH yang merah)

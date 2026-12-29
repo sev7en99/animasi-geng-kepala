@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // ADEGAN: naskah S01-S57 jadi gerak, properti, isi layar, dan kamera. Semua waktu = detik film.
 import {T,V,cl,mix,S,PI,ease,ns} from './mesin.js';import {buat as kejadian,W0,W1,jl} from './kejadian.js';import {hms,jamRuang,LIMIT,SPLIT,ACTUAL} from './film.js';import {Aktor} from './lakon.js';import {Gerak} from './kucing.js';import DATA from './data.js';
 export function naskah({X,PM,D,mulut}){const TH=X.TH,KJ={},K=v=>KJ[v]??=kejadian(PM.A.r,PM.B.r,v,{A:w=>mulut('A')(w+354),B:w=>mulut('B')(w+354)}),W=(id,i=0)=>D[id].kata[i];

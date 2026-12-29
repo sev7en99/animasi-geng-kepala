@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // SET: pos satpam 3,6 x 3,2 m, lorong servis di utara, dan semua properti. +X timur, -Z utara.
 import {T,V,S,PI,cl,mix,mat,glow,tex,add,grp,ball,cap,cyl,rbox,spot,point} from './mesin.js';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 const R=(n=>()=>{n=(n*16807)%2147483647;return n/2147483647})(4242);

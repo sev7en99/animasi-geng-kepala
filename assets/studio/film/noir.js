@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // STUDIO: mesin bersama. Dua rupa: noir (hitam-putih, cuma benda MERAH yang merah) dan warna (export const warna=true di berkas film).
 import {T,V,cl,mix,S,PI,ease,ns,tex,add,grp,ball,cyl,rbox} from './mesin.js';import {BIKIN} from './karakter.js';import {rig} from './rangka.js';import {Aktor,POSE} from './lakon.js';
 import {POSE_SEMUA,EMO_SEMUA} from './pose.js';

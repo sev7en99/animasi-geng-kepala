@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // RANGKA: panggul, punggung yang melengkung, leher, bahu yang ikut terangkat, siku dan lutut dengan panjang tulang tetap.
 // Semua dihitung di koordinat dunia. Badan (baju) dilenturkan per titik mengikuti punggung.
 import {T,V,cl,mix,S,PI} from './mesin.js';

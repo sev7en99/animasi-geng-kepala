@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // BENDA: perlengkapan bersama seri sejarah kelam.
 export const benda=A=>{const{T,V,cl,mix,S,C,PI,ease,tex,add,grp,ball,cyl,rbox,M,G1,MERAH,papanT,lapuk,kaca,ns}=A;
  const bentuk=(P,d,b=.02)=>{const s=new T.Shape();P.forEach(([x,y],i)=>i?s.lineTo(x,y):s.moveTo(x,y));s.closePath();const g=new T.ExtrudeGeometry(s,{depth:d,bevelEnabled:b>0,bevelSize:b,bevelThickness:b,bevelSegments:2,curveSegments:10});g.translate(0,0,-d/2);return g};

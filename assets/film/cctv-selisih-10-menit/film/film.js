@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // FILM: satu evaluasi per waktu. Dunia fisik, kamera CCTV, layar monitor, dan kamera film.
 import {T,V,cl,mix,S,PI,ease,ns} from './mesin.js';import {bangun} from './set.js';import {pemeran,genggam} from './pemeran.js';import {Reflector} from 'three/addons/objects/Reflector.js';import {naskah} from './adegan.js';import DATA from './data.js';
 export const LAMA=420,PREVIEW=84,ACTUAL=354,LIMIT=366,SPLIT=381;

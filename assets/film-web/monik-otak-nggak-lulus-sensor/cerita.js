@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 export default ({mix,ease,jalan})=>({
   warna:{monik:'#ffb3c4',codet:'#ffd27a',bayu:'#cfe8b0'},
   adegan:[

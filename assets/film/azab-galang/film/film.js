@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // AZAB TUKANG NGEBACOT. Semua waktu dihitung dari dialog, jadi ganti suara nggak merusak adegan.
 import {T,V,cl,mix,S,PI,ease,ns,tex} from './mesin.js';import {BIKIN} from './karakter.js';import {rig} from './rangka.js';import {Aktor,POSE} from './lakon.js';import {gang,duka,kubur} from './set.js';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';import DATA from './data.js';
 const D=Object.fromEntries(DATA.map(d=>[d.id,d])),a=i=>D[i].mulai,b=i=>D[i].akhir,w=(i,k)=>D[i].kata[Math.min(k,D[i].kata.length-1)];

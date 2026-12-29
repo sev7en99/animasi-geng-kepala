@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // CERITA: siapa berdiri di mana, kamera, benda, dan gestur per kata.
 // Panduan lengkap: references/adegan.md dan references/gestur.md di folder skill.
 export default ({S,mix,ease,back,wob,jalan})=>({

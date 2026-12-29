@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // ADEGAN: semua kunci gerak dan kamera. Detik mutlak film; fr(n) = frame n.
 import {K,KK,hanya,siapkan} from './mesin.js';import DATA from './data.js';
 const fr=n=>n/24,PI=Math.PI,O='ojol',A='asih',L='lela';

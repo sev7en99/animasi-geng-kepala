@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // BANDA 1621: pulau yang dihabisi demi pala. Yang merah: selaput pala dan api.
 import {benda} from './benda.js';
 export const adegan=A=>{const{H,W,ku,cam,CU,a,b,w,M,G1,MERAH,lapuk,papanT,Scn,lampu,berkas,debu,kaca,langit,cakram,laut,hujan,PM,main,siluet,akt,cetak,pk,huruf,ketik,angka,T,V,cl,mix,S,C,PI,ease,ns,tex,add,grp,ball,cyl,rbox,emo}=A,Q=benda(A),g=A.g;

@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 import {T,V,cl,mix,ease,siluet,lapis,S} from './mesin.js';import {bangun} from './set.js';import {BIKIN} from './karakter.js';import {rig} from './rangka.js';import {Aktor} from './lakon.js';import DATA from './data.js';
 export const FPS=60,DUR=17.6;
 export const SUARA=[['D09',2.4],['D10',4.6],['D13',7.25],['D12',13.0]];

@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // LAKON: gerak dari pose kunci lewat pegas orde dua (ancang-ancang, lewat sedikit, tenang).
 // Urutan tubuh: mata -> kepala -> dada -> tangan. Kaki menapak, panggul mencari keseimbangan di atas kaki.
 import {T,V,cl,mix,S,PI,ease,ns} from './mesin.js';import {BENTUK} from './karakter.js';

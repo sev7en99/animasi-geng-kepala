@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // SET dan PROPERTI: warung (W), jalan (J), lift (E), lantai nol (Z).
 import {T,V,S,PI,cl,mix,ns,mat,glow,tex,add,grp,ball,cap,cyl,rbox,spot,point,dinding} from './mesin.js';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';

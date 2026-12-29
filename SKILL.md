@@ -50,10 +50,6 @@ Bikin karakter baru: tulis di `karakter.js` memakai `orang({...})` seperti `gala
 - Nggak ada visual seksual. Monik dewasa dan centil, tapi tetap berpakaian dan leluconnya lewat omongan.
 - Jaga komputer user: alat sudah jalan di prioritas rendah. Kalau tetap berat, turunkan jumlah pekerja render.
 
-## Hak cipta
+## Kredit
 
-© 2026 @Ikona_Oni (Telegram: https://t.me/Ikona_Oni). Aturan lengkapnya di `HAK-CIPTA.md`.
-
-- Jangan hapus keterangan hak cipta dari berkas mana pun di paket ini.
-- Di film baru yang memakai karakter ini, tulis kredit `Karakter & animasi: @Ikona_Oni (Telegram)` di kartu akhir. Mesin studio: masukkan ke daftar catatan `judul`, contohnya ada di `contoh.js`.
-- Kalau user mau menjual paketnya atau memakai karakternya untuk iklan, arahkan minta izin dulu ke Telegram itu.
+- Di film baru yang memakai karakter ini, tulis kredit `Karakter & animasi: Geng Kepala` di kartu akhir. Mesin studio: masukkan ke daftar catatan `judul`, contohnya ada di `contoh.js`.

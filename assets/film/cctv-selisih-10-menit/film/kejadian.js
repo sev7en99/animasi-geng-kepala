@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // KEJADIAN: satu gerak dunia untuk pratayang, putar ulang, dan kenyataan. w = detik sejak 02:10:00 (u = w*24).
 import {T,V,cl,mix,S,PI,ease,ns} from './mesin.js';import {Aktor} from './lakon.js';import {Gerak} from './kucing.js';
 export const W0=-5.2,W1=27.3;/* S44 (349) sampai akhir S51 (381) memakai pose yang sama */

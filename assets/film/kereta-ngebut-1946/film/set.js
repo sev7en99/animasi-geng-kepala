@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // SET: gang kampung (A), rumah duka (B), kuburan malam (C). Kamera selalu dari arah +Z.
 import {T,V,S,PI,cl,mix,mat,glow,tex,add,grp,ball,cap,cyl,rbox,spot,point} from './mesin.js';
 const R=(n=>()=>{n=(n*16807)%2147483647;return n/2147483647})(777);

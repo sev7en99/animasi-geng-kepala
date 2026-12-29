@@ -1,4 +1,4 @@
-<!DOCTYPE html><!-- © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md --><meta charset="utf-8"><canvas id="c" width="1600" height="1800"></canvas>
+<!DOCTYPE html><meta charset="utf-8"><canvas id="c" width="1600" height="1800"></canvas>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"}}</script>
 <script type="module">import {T,V} from './mesin.js';import {bangun} from './set.js';
 const r=new T.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,preserveDrawingBuffer:true});r.setSize(1600,1800,false);r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.toneMapping=T.ACESFilmicToneMapping;const X=bangun(r);r.autoClear=false;

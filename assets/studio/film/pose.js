@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // KAMUS GESTUR: semua pose tangan dan raut dari semua film Geng Kepala.
 // Pose: [pergelangan [keluar,tinggi,depan], arah jari, arah telapak, bentuk jari, arah siku]. Dipakai untuk tangan kiri maupun kanan (dicermin otomatis).
 // Raut: [senyum, alis (+ sedih, - marah), alis naik, kelopak turun, mata melotot].

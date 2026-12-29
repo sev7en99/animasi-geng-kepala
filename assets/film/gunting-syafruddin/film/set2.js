@@ -1,4 +1,4 @@
-/* © 2026 @Ikona_Oni (Telegram). Hak cipta dilindungi. Lihat HAK-CIPTA.md */
+
 // SET film sejarah: warung Mpok Lela (sekarang) dan bank tahun 1950, plus benda: duit, gunting.
 import {T,V,S,PI,mat,glow,tex,add,grp,ball,cap,cyl,rbox,spot,point} from './mesin.js';import {gang} from './set.js';
 const R=(n=>()=>{n=(n*16807)%2147483647;return n/2147483647})(1950),F='"Baloo 2",Arial';
