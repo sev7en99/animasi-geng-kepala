@@ -24,4 +24,4 @@ export const adegan=A=>{const{a,b,w,M,G1,MERAH,lapuk,papanT,Scn,lampu,berkas,deb
   [tC,t=>pk(t,tC,[[-.5,1.35,3.9],[.35,1.35,-.4]],[[-.2,1.35,2.9],[.38,1.38,-.4]],34,tJud-tC)]];
  const dunia=(t,n,Z,B,ked)=>{dd.g(t);bk.material.uniforms.t.value=t;pintu.rotation.y=-1.9*ease((t-tBuka)/.55)*-1;lk.intensity=18*ked;const adaC=t>tBuka;PM.C.g.visible=adaC;kotak.visible=adaC;kotak.position.set(.36,.78,.02);kotak.rotation.y=-.3;luar.material.color.setScalar(t<tBuka?.2:1.6)};
  const atas=(t,n)=>ketik('PUKUL 02.13',300,72,t,.4,tBuka-.05);
- return{LAMA,WAKTU:{tKetuk,tBuka,tU,tC,tJud,LAMA},bab,K,tJud,dunia,atas,goyang:[[tKetuk,.05,8],[tKetuk+.3,.05,8]],tebal:['Paket.','takut.'],judul:['PAKET','SIAPA?',['Contoh bawaan skill Geng Kepala','Karakter & animasi: Geng Kepala']]}};
+ return{LAMA,WAKTU:{tKetuk,tBuka,tU,tC,tJud,LAMA},bab,K,tJud,dunia,atas,goyang:[[tKetuk,.05,8],[tKetuk+.3,.05,8]],tebal:['Paket.','takut.'],judul:['PAKET','SIAPA?',['Contoh bawaan skill Geng Kepala']]}};

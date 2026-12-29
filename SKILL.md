@@ -50,6 +50,3 @@ Bikin karakter baru: tulis di `karakter.js` memakai `orang({...})` seperti `gala
 - Nggak ada visual seksual. Monik dewasa dan centil, tapi tetap berpakaian dan leluconnya lewat omongan.
 - Jaga komputer user: alat sudah jalan di prioritas rendah. Kalau tetap berat, turunkan jumlah pekerja render.
 
-## Kredit
-
-- Di film baru yang memakai karakter ini, tulis kredit `Karakter & animasi: Geng Kepala` di kartu akhir. Mesin studio: masukkan ke daftar catatan `judul`, contohnya ada di `contoh.js`.
